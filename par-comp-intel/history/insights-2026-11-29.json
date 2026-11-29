@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "weekday": "Sunday",
   "first_seen": "2026-11-29T09:16:38.926846+00:00",
-  "last_updated": "2026-11-29T21:22:48.436290+00:00",
+  "last_updated": "2026-11-29T21:53:12.850665+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - QSR Web\"",
@@ -99,21 +99,21 @@
       "first_detected": "2026-11-29T09:16:38.926846+00:00"
     },
     {
-      "text": "Lightspeed shows concentrated financial/market activity \u2014 10 tracked financial/market items this cycle. Latest: \"Lightspeed Commerce Inc (3L50.SG) interactive stock chart - Yahoo Finance Australia\"",
+      "text": "Lightspeed shows concentrated financial/market activity \u2014 11 tracked financial/market items this cycle. Latest: \"Lightspeed Commerce (TSX:LSPD) Expands Restaurant Workflow Links, Is The Stock Still Cheap? - Yahoo Finance\"",
       "sources": [
-        {
-          "title": "Lightspeed Commerce Inc (3L50.SG) interactive stock chart - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYmFuVkRld3ZYaldNRDJZTVJMWXAwdDBad1VrTXNCcUdublZtMWthNlJjQ2l4N2JQdmVBbmEwVENoTGZPSHVoZ09qc2Vnc2JvQklZQkRRSGlzaWFTZXc?oc=5",
-          "source": "Google News"
-        },
         {
           "title": "Lightspeed Commerce (TSX:LSPD) Expands Restaurant Workflow Links, Is The Stock Still Cheap? - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlYzQlhsLU8tcWVPdWoyRUl5TDJXRE51OUU4T0tTMHhYUURhblQxWDlPclpqaUI0NWk5V2xaVTYyZHpmenJvcGtENkNXd2JwM2lLUkdSLWYySXR4MmthajhVb1AyakVFMzR6dTduSXNXeG1QOWVmWnFzM29pVm02VkY5Mzg2RVNDV0FsOEpJVkVFaGIyMUEwV0s1QzFXYm5YQWJZ?oc=5",
           "source": "Google News"
         },
         {
-          "title": "Lightspeed Commerce (TSX:LSPD) Stock Looks Reasonable Given Its Sales Gap - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkpFejdfZzFjbjRDdHdrNnl1NVdONzdwU2hxWHkzZ19wcVNqMHZlY2ZkVGtnZWtqcGhmdXpzdEhRT2UtY2V0UEJvd19GT043UlJHd2xBRFBRTE16VnMwajhwNE1zREdQS3dnemNYcFNCMUxXVWpUdjFHdHlNUkpfWEpzZE93ZjdJb3JDVzFRTUotYm9tMHlGRHFMSVQwRjQ3?oc=5",
+          "title": "8 Types of Promotions to Drive Revenue During the Holidays [2026]",
+          "url": "https://www.lightspeedhq.com/blog/sales-promotion-types/",
+          "source": "Lightspeed blog"
+        },
+        {
+          "title": "Is Lightspeed Commerce (TSX:LSPD) Undervalued After Its Latest Quarterly Results? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlN5N3YtTDdUUmZ0QmdYWFk3elNSc2M3cjk0SThEa3lfa1AtelFhMmEtLWxCU3RzREtvNGpDa2pFSW92QmlrMDZXc3RvY2Q5SEl4U0o2Nmw5Rk9tQWJQbVJrNWE2SlFocVpMZjlpbEsxeVJFUWhVZ0Z2R1A2aGxTLTBRZDFqamFBMTZQV2FQZzQ4MjZ3ODdPenZacWE5S3lrLWZmWnN2V3M?oc=5",
           "source": "Google News"
         }
       ],
@@ -154,7 +154,7 @@
       "first_detected": "2026-11-29T18:08:31.059793+00:00"
     },
     {
-      "text": "Toast shows concentrated financial/market activity \u2014 10 tracked financial/market items this cycle. Latest: \"Learn Why The Bull Case For Toast Stock Could Change Following FTC Fee Probe - Simply Wall St\"",
+      "text": "Toast shows concentrated financial/market activity \u2014 11 tracked financial/market items this cycle. Latest: \"Learn Why The Bull Case For Toast Stock Could Change Following FTC Fee Probe - Simply Wall St\"",
       "sources": [
         {
           "title": "Learn Why The Bull Case For Toast Stock Could Change Following FTC Fee Probe - Simply Wall St",
@@ -227,22 +227,22 @@
     },
     {
       "company": "SpotOn",
-      "count": 36
+      "count": 37
     },
     {
       "company": "Lightspeed",
-      "count": 33
+      "count": 34
     },
     {
       "company": "DoorDash",
-      "count": 26
-    },
-    {
-      "company": "Fiserv",
-      "count": 25
+      "count": 27
     },
     {
       "company": "TouchBistro",
+      "count": 26
+    },
+    {
+      "company": "NCR Voyix",
       "count": 25
     },
     {
@@ -250,7 +250,7 @@
       "count": 25
     },
     {
-      "company": "NCR Voyix",
+      "company": "Fiserv",
       "count": 24
     }
   ]
