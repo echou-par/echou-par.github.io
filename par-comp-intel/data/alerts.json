@@ -1,9 +1,8 @@
 {
-  "updated": "2026-11-30T00:39:18.233197+00:00",
-  "total": 9,
+  "updated": "2026-11-30T09:40:53.572224+00:00",
+  "total": 7,
   "by_category": {
-    "stock_move": 7,
-    "regulatory": 2
+    "stock_move": 7
   },
   "alerts": [
     {
@@ -13,10 +12,10 @@
       "headline": "PAR (PAR) stock up 18.0% over the past week",
       "url": "https://finance.yahoo.com/quote/PAR",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 3,
       "note": "+18.0% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     },
     {
       "category": "stock_move",
@@ -25,10 +24,10 @@
       "headline": "NCR Voyix (VYX) stock up 16.6% over the past week",
       "url": "https://finance.yahoo.com/quote/VYX",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 3,
       "note": "+16.6% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     },
     {
       "category": "stock_move",
@@ -37,34 +36,10 @@
       "headline": "Shift4 (FOUR) stock up 21.0% over the past week",
       "url": "https://finance.yahoo.com/quote/FOUR",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 3,
       "note": "+21.0% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
-    },
-    {
-      "category": "regulatory",
-      "severity": "medium",
-      "company": "NCR Voyix",
-      "headline": "Wendy's, NCR Voyix Face Antitrust Suit Over Franchise Menu Pricing - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUi1tZGdqMmxOZnFHRGIwdHpGU04yUnl4V3YtSUJabG5CUjJpTk9oM2pqM3JUM0V0TmwzOUdqMG9vRUJrNTRKREllb3J6Nk1wWkRXSTEtc3RHUWNuSkQ0aldnVUVnTklraEdEZFRNQlZ1NU14UlE?oc=5",
-      "source": "Google News",
-      "date": "Wed, 25 Nov 2026 06:35:00 GMT",
-      "par_relevance": 3,
-      "note": null,
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
-    },
-    {
-      "category": "regulatory",
-      "severity": "medium",
-      "company": "NCR Voyix",
-      "headline": "CPI | Wendy\u2019s Hit With Antitrust Suit Over Pricing Technology - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRno3NzlOSXNYTGp5RF9wRG05ODRXVmpzcy15ZVpFOFptdnlReDl0V0swd2cxYmc5dVlRSnJUY0ZmamdEMmxua2c4eVY4ZjFqRkVoTzUyX0lrLTJzd0F5Yl9WSmdPWkw5STMydFJNZFRGREpvMUR5VU95dndpNWR2Z3JGY3RJVzZrMVVFMFRQa2FnZw?oc=5",
-      "source": "Google News",
-      "date": "Tue, 24 Nov 2026 20:22:04 GMT",
-      "par_relevance": 3,
-      "note": null,
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     },
     {
       "category": "stock_move",
@@ -73,10 +48,10 @@
       "headline": "Toast (TOST) stock up 10.3% over the past week",
       "url": "https://finance.yahoo.com/quote/TOST",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 3,
       "note": "+10.3% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     },
     {
       "category": "stock_move",
@@ -85,10 +60,10 @@
       "headline": "Lightspeed (LSPD) stock up 7.4% over the past week",
       "url": "https://finance.yahoo.com/quote/LSPD",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 3,
       "note": "+7.4% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     },
     {
       "category": "stock_move",
@@ -97,10 +72,10 @@
       "headline": "Fiserv (FISV) stock up 10.0% over the past week",
       "url": "https://finance.yahoo.com/quote/FISV",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 3,
       "note": "+10.0% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     },
     {
       "category": "stock_move",
@@ -109,10 +84,10 @@
       "headline": "DoorDash (DASH) stock up 10.0% over the past week",
       "url": "https://finance.yahoo.com/quote/DASH",
       "source": "Yahoo Finance",
-      "date": "2026-11-30T00:39:18.233197+00:00",
+      "date": "2026-11-30T09:40:53.572224+00:00",
       "par_relevance": 2,
       "note": "+10.0% 1W",
-      "detected_at": "2026-11-30T00:39:18.233197+00:00"
+      "detected_at": "2026-11-30T09:40:53.572224+00:00"
     }
   ]
 }
