@@ -1,58 +1,33 @@
 {
-  "updated": "2026-12-01T12:04:03.143251+00:00",
-  "total": 4,
+  "updated": "2026-12-02T11:10:52.967607+00:00",
+  "total": 2,
   "by_category": {
-    "regulatory": 1,
-    "stock_move": 3
+    "stock_move": 2
   },
   "alerts": [
-    {
-      "category": "regulatory",
-      "severity": "medium",
-      "company": "NCR Voyix",
-      "headline": "Wendy's, NCR Voyix Face Antitrust Suit Over Franchise Menu Pricing - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUi1tZGdqMmxOZnFHRGIwdHpGU04yUnl4V3YtSUJabG5CUjJpTk9oM2pqM3JUM0V0TmwzOUdqMG9vRUJrNTRKREllb3J6Nk1wWkRXSTEtc3RHUWNuSkQ0aldnVUVnTklraEdEZFRNQlZ1NU14UlE?oc=5",
-      "source": "Google News",
-      "date": "Wed, 25 Nov 2026 06:35:00 GMT",
-      "par_relevance": 3,
-      "note": null,
-      "detected_at": "2026-12-01T12:04:03.143251+00:00"
-    },
     {
       "category": "stock_move",
       "severity": "medium",
       "company": "PAR",
-      "headline": "PAR (PAR) stock up 8.9% over the past week",
+      "headline": "PAR (PAR) stock up 10.2% over the past week",
       "url": "https://finance.yahoo.com/quote/PAR",
       "source": "Yahoo Finance",
-      "date": "2026-12-01T12:04:03.143251+00:00",
+      "date": "2026-12-02T11:10:52.967607+00:00",
       "par_relevance": 3,
-      "note": "+8.9% 1W",
-      "detected_at": "2026-12-01T12:04:03.143251+00:00"
-    },
-    {
-      "category": "stock_move",
-      "severity": "medium",
-      "company": "NCR Voyix",
-      "headline": "NCR Voyix (VYX) stock up 9.0% over the past week",
-      "url": "https://finance.yahoo.com/quote/VYX",
-      "source": "Yahoo Finance",
-      "date": "2026-12-01T12:04:03.143251+00:00",
-      "par_relevance": 3,
-      "note": "+9.0% 1W",
-      "detected_at": "2026-12-01T12:04:03.143251+00:00"
+      "note": "+10.2% 1W",
+      "detected_at": "2026-12-02T11:10:52.967607+00:00"
     },
     {
       "category": "stock_move",
       "severity": "medium",
       "company": "Shift4",
-      "headline": "Shift4 (FOUR) stock up 9.8% over the past week",
+      "headline": "Shift4 (FOUR) stock up 7.3% over the past week",
       "url": "https://finance.yahoo.com/quote/FOUR",
       "source": "Yahoo Finance",
-      "date": "2026-12-01T12:04:03.143251+00:00",
+      "date": "2026-12-02T11:10:52.967607+00:00",
       "par_relevance": 3,
-      "note": "+9.8% 1W",
-      "detected_at": "2026-12-01T12:04:03.143251+00:00"
+      "note": "+7.3% 1W",
+      "detected_at": "2026-12-02T11:10:52.967607+00:00"
     }
   ]
 }
