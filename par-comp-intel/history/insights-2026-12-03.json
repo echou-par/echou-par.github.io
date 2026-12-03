@@ -2,7 +2,7 @@
   "date": "2026-12-03",
   "weekday": "Thursday",
   "first_seen": "2026-12-03T13:44:06.992214+00:00",
-  "last_updated": "2026-12-03T15:57:28.277719+00:00",
+  "last_updated": "2026-12-03T16:45:29.441717+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Fiserv, Square, Toast appeared together in coverage \u2014 \"Fiserv\u2019s Clover joins Toast and Square in selling AI as a time-saver for small businesses - eMarketer\"",
@@ -143,7 +143,7 @@
       "first_detected": "2026-12-03T15:57:28.277719+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 11 tracked partnership items this cycle. Latest: \"McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web\"",
       "sources": [
         {
           "title": "McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web",
@@ -187,7 +187,7 @@
       "first_detected": "2026-12-03T15:57:28.277719+00:00"
     },
     {
-      "text": "Lightspeed shows concentrated financial/market activity \u2014 10 tracked financial/market items this cycle. Latest: \"Lightspeed Commerce (TSX:LSPD) Expands Restaurant Workflow Links, Is The Stock Still Cheap? - Yahoo Finance\"",
+      "text": "Lightspeed shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"Lightspeed Commerce (TSX:LSPD) Expands Restaurant Workflow Links, Is The Stock Still Cheap? - Yahoo Finance\"",
       "sources": [
         {
           "title": "Lightspeed Commerce (TSX:LSPD) Expands Restaurant Workflow Links, Is The Stock Still Cheap? - Yahoo Finance",
@@ -229,6 +229,23 @@
       ],
       "company": "PAR",
       "first_detected": "2026-12-03T15:57:28.277719+00:00"
+    },
+    {
+      "text": "Fiserv (FISV) stock declined 10.5% over the past week \u2014 material weekly move relative to broader cohort.",
+      "sources": [
+        {
+          "title": "Fiserv/Clover to continue as Tipperary jersey sponsor to 2029 - Tipp FM",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzFwZ1pYa3BaajI4MFNSYWNJSFNNYzBSR3EyX2lMaWxXYjZNV3FVZzZDbzNJekJMNGlQRDFRWTBPeHhqTHljRlF6XzdQVGxybHZxa1ZxUW5HMHlrZWRxbkJjYTZPVW5VbmhjWEFQYmgxd211bDJ5YlhnQlhYRVdQTmdMWksxNTNZYWRWWXpqal8yWHc3?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "What Is Fiserv (FISV) Planning With Its Debit Networks And Clover AI? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXJhQzdiV1RDM192azZVdUd1R2JRR0RKZmlNZTJJaWpVNUNZOFh5MVhOUGt0UnhGRGxybk5EWGtyQ01oYmxsd280SHhjS1g0QVc4akk1aWhiR3ZwNkRiblVhamV2Y1dRSWdIaFRKZnE5M3l6NnpLaGhpYm1TRnZwaWNMcWhla1ROakotMUlENDVIb3dxSFdDWkx5ZE1NSUVB?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Fiserv",
+      "first_detected": "2026-12-03T16:45:29.441717+00:00"
     }
   ],
   "most_mentioned": [
@@ -237,23 +254,19 @@
       "count": 51
     },
     {
-      "company": "SpotOn",
-      "count": 34
+      "company": "Lightspeed",
+      "count": 35
     },
     {
-      "company": "Lightspeed",
-      "count": 34
+      "company": "SpotOn",
+      "count": 31
     },
     {
       "company": "DoorDash",
-      "count": 28
+      "count": 27
     },
     {
       "company": "NCR Voyix",
-      "count": 26
-    },
-    {
-      "company": "TouchBistro",
       "count": 26
     },
     {
@@ -262,6 +275,10 @@
     },
     {
       "company": "Global Payments",
+      "count": 25
+    },
+    {
+      "company": "Paytronix",
       "count": 25
     }
   ]
