@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "weekday": "Friday",
   "first_seen": "2026-12-04T08:29:46.338011+00:00",
-  "last_updated": "2026-12-04T21:31:12.991145+00:00",
+  "last_updated": "2026-12-04T22:05:32.658817+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Shift4, Toast appeared together in coverage \u2014 \"Shift4 Signs Belmont Park, While Toast Recruits Hotel Equities - Digital Transactions\"",
@@ -71,13 +71,8 @@
       "first_detected": "2026-12-04T08:29:46.338011+00:00"
     },
     {
-      "text": "NCR Voyix shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"NCR Voyix Corp (NCR1.HA) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada\"",
+      "text": "NCR Voyix shows concentrated financial/market activity \u2014 9 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock Price, News, Quote & History - Yahoo! Finance Canada\"",
       "sources": [
-        {
-          "title": "NCR Voyix Corp (NCR1.HA) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WcEI0RnA0RXUtc1g0Nlp0OUd6SUZXbnliQVZfZmtxWmZrMllpX1pzT2RiZDhxRWw1bjBxRHQ3S19obGZERU1vVXJzTVNTaFB6S0dqQkRBT041emVvS2c?oc=5",
-          "source": "Google News"
-        },
         {
           "title": "NCR Voyix Corporation (VYX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfbEI1ZjR6VHV3VWVJeDgyR2g0WWNIcHcwbXUtS2gyWnN4cTBTTWk1RjBpTGtfYUhCMU11Vmg3RlJuMlZHdEpFNW8ydlhvVHZZ?oc=5",
@@ -86,6 +81,11 @@
         {
           "title": "NCR Voyix Corp (NCR1.HM) Valuation Measures & Financial Statistics - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MU0tHVUdUZlRROER4M0FraTVITFgwLTFHOFBnTmJsamNiOVZYR1hoYWd2dFoxWndjZ21YYlp1Qmw2LWZOaVlWa2NfeWRGNVkwVzNHbDliWnNrbm5XOVptN3NkNllBVU5FUlE?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdEZkV1NqSDRUTkdhaVd6NXlyRkllbG9PNFhLREJ1eGgxb0tjOTNZMUROU2RLZ29mSkN1VmtadWhYcXd0NkE1cDQ4Z0NmZS1HQkJBeHo5dlhuam50NkxYZlZxMVdOazBWRHN0TFFWVFIxSkdKTHJJRG9EWmVrNnVVNng5SjVNOGF0QVduZ01mWQ?oc=5",
           "source": "Google News"
         }
       ],
@@ -191,6 +191,39 @@
       ],
       "company": "Lightspeed",
       "first_detected": "2026-12-04T21:31:12.991145+00:00"
+    },
+    {
+      "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect Earns Premier Status for Uber Eats and Uber Direct Integrations | - Restaurant Technology News\"",
+      "sources": [
+        {
+          "title": "Deliverect Earns Premier Status for Uber Eats and Uber Direct Integrations | - Restaurant Technology News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmgyajg1em9xS0J4R0Y5eEljTUotMHBMQzRSX1hCR0lyUG9EUWx2N1lsdHlFQ0EyWDFiNFBfbUFIN1k4Yl9neGRobWk2SzI4czVGZy00SWRRY2hoeGhrQWJFS3FqMkhia19ZUkpCcHdzQkJfUDlsdnNTRkhFNXhKd1hJYkFhWXJtWExMZlA5QUhnMVpDXzFxRUx4RGhkOFBadVF5dXFtQkQtR25YTUZGZF9iZDRMTFZGanFXcA?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "first_detected": "2026-12-04T22:05:32.658817+00:00"
+    },
+    {
+      "text": "Shift4 shows concentrated campaign activity \u2014 3 tracked campaign items this cycle. Latest: \"Top 5 Decliners Dropping Today: Shift4 Payments (NYSE:FOUR), Polibeli (NASDAQ:PLBL) and More - kalkine.com\"",
+      "sources": [
+        {
+          "title": "Top 5 Decliners Dropping Today: Shift4 Payments (NYSE:FOUR), Polibeli (NASDAQ:PLBL) and More - kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSTNzYnRDUVUtMlBZYV9EUGk4WXF2MENzS2E3UUI0M001eFZrX3Q3eFJCc1lnb1BYNU5HSDhvbEFWQzRhY1NUS3J3b1JyVmpDd0ZQYWlCc2RIdk16dHp6ai1ITGdLN01MTWJDUGkzRzVpcEtldXk0T0FyaDNZUnNiemRFUU9ZQl9aV3VfeWNESnpka1ZQUVVPaEtiOV9vTHZteWV2Zzlpc3JvNU5NcFhEMmpud0x2SFhKQ3ZyZk1CVQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "PELICANS SHIFT INTO THE HOLIDAYS SWEEPSTAKES PRESENTED BY SHIFT4 - NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEpmS3hrYVR2c0tNeUlyaTNXSlZocC1oMnhFUUM1YkF5SklSbzFnc0xoVHhjemphemcwY0pWb2U4dGxRQ2RPMFJwdWc2Z1Q1a0tRYWc2YnEzNUV1ZzhOWkcwWnNhZUFaNldRNDBEa2xyWWsxQXJBR2F4ZXNSblVvbFB3?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Why Shift4 Payments (FOUR) Is Back In The Spotlight - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazlBc2tlVUZoY0hma09tcUVVRk43NlRxendWZElLUHV4N2FaXzFiWHZtcndiVl9IeDVQY3YxRXYzUk9aejJ4YnptVGRqWkRfTGI2RE1za19QTXlnS3d6bjNwdFc2cDZ1SWdfMTBjb2d0dkl5UFdjUTY0S1laMWhzQ1ZDem9pMmVyQUxwWW43U1JoSGV1Ym1CMldR?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Shift4",
+      "first_detected": "2026-12-04T22:05:32.658817+00:00"
     }
   ],
   "most_mentioned": [
@@ -208,11 +241,15 @@
     },
     {
       "company": "DoorDash",
-      "count": 28
+      "count": 27
     },
     {
       "company": "TouchBistro",
       "count": 26
+    },
+    {
+      "company": "NCR Voyix",
+      "count": 25
     },
     {
       "company": "Global Payments",
@@ -220,10 +257,6 @@
     },
     {
       "company": "Paytronix",
-      "count": 25
-    },
-    {
-      "company": "Sparkfly",
       "count": 25
     }
   ]
