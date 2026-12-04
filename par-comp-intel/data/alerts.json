@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:45:29.441717+00:00",
+  "updated": "2026-12-04T08:29:46.338011+00:00",
   "total": 2,
   "by_category": {
     "stock_move": 2
@@ -9,25 +9,25 @@
       "category": "stock_move",
       "severity": "medium",
       "company": "NCR Voyix",
-      "headline": "NCR Voyix (VYX) stock down 9.5% over the past week",
+      "headline": "NCR Voyix (VYX) stock down 11.4% over the past week",
       "url": "https://finance.yahoo.com/quote/VYX",
       "source": "Yahoo Finance",
-      "date": "2026-12-03T16:45:29.441717+00:00",
+      "date": "2026-12-04T08:29:46.338011+00:00",
       "par_relevance": 3,
-      "note": "-9.5% 1W",
-      "detected_at": "2026-12-03T16:45:29.441717+00:00"
+      "note": "-11.4% 1W",
+      "detected_at": "2026-12-04T08:29:46.338011+00:00"
     },
     {
       "category": "stock_move",
       "severity": "medium",
       "company": "Fiserv",
-      "headline": "Fiserv (FISV) stock down 10.5% over the past week",
+      "headline": "Fiserv (FISV) stock down 10.3% over the past week",
       "url": "https://finance.yahoo.com/quote/FISV",
       "source": "Yahoo Finance",
-      "date": "2026-12-03T16:45:29.441717+00:00",
+      "date": "2026-12-04T08:29:46.338011+00:00",
       "par_relevance": 3,
-      "note": "-10.5% 1W",
-      "detected_at": "2026-12-03T16:45:29.441717+00:00"
+      "note": "-10.3% 1W",
+      "detected_at": "2026-12-04T08:29:46.338011+00:00"
     }
   ]
 }
