@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:53:30.821072+00:00",
+  "updated": "2026-12-09T01:25:42.734692+00:00",
   "ranges": {
     "1W": [
       {
@@ -11,14 +11,14 @@
       {
         "ticker": "TOST",
         "company": "Toast",
-        "change_pct": -0.94,
-        "price": 34.75
+        "change_pct": -0.97,
+        "price": 34.74
       },
       {
         "ticker": "DASH",
         "company": "DoorDash",
-        "change_pct": -0.94,
-        "price": 174.04
+        "change_pct": 2.79,
+        "price": 180.59
       },
       {
         "ticker": "VYX",
@@ -29,20 +29,20 @@
       {
         "ticker": "LSPD",
         "company": "Lightspeed",
-        "change_pct": 1.03,
-        "price": 9.84
+        "change_pct": -0.72,
+        "price": 9.67
       },
       {
         "ticker": "FOUR",
         "company": "Shift4",
-        "change_pct": -6.13,
-        "price": 41.5
+        "change_pct": -4.7,
+        "price": 42.13
       },
       {
         "ticker": "XYZ",
         "company": "Block (Square)",
-        "change_pct": -2.47,
-        "price": 77.84
+        "change_pct": -2.43,
+        "price": 77.87
       },
       {
         "ticker": "GPN",
@@ -59,8 +59,8 @@
       {
         "ticker": "UBER",
         "company": "Uber",
-        "change_pct": -5.67,
-        "price": 62.38
+        "change_pct": -3.43,
+        "price": 63.86
       }
     ],
     "1M": [
@@ -73,14 +73,14 @@
       {
         "ticker": "TOST",
         "company": "Toast",
-        "change_pct": -0.06,
-        "price": 34.75
+        "change_pct": -0.09,
+        "price": 34.74
       },
       {
         "ticker": "DASH",
         "company": "DoorDash",
-        "change_pct": -3.82,
-        "price": 174.04
+        "change_pct": -0.2,
+        "price": 180.59
       },
       {
         "ticker": "VYX",
@@ -91,20 +91,20 @@
       {
         "ticker": "LSPD",
         "company": "Lightspeed",
-        "change_pct": -4.93,
-        "price": 9.84
+        "change_pct": -6.57,
+        "price": 9.67
       },
       {
         "ticker": "FOUR",
         "company": "Shift4",
-        "change_pct": -7.8,
-        "price": 41.5
+        "change_pct": -6.4,
+        "price": 42.13
       },
       {
         "ticker": "XYZ",
         "company": "Block (Square)",
-        "change_pct": -12.1,
-        "price": 77.84
+        "change_pct": -12.07,
+        "price": 77.87
       },
       {
         "ticker": "GPN",
@@ -121,8 +121,8 @@
       {
         "ticker": "UBER",
         "company": "Uber",
-        "change_pct": -12.35,
-        "price": 62.38
+        "change_pct": -10.27,
+        "price": 63.86
       }
     ],
     "3M": [
