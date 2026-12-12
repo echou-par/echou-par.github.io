@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-11T10:33:46.208765+00:00",
-  "total": 6,
+  "updated": "2026-12-12T04:01:35.123256+00:00",
+  "total": 3,
   "by_category": {
     "analyst_downgrade": 1,
-    "stock_move": 5
+    "stock_move": 2
   },
   "alerts": [
     {
@@ -16,67 +16,31 @@
       "date": "Wed, 09 Dec 2026 13:34:00 GMT",
       "par_relevance": 3,
       "note": null,
-      "detected_at": "2026-12-11T10:33:46.208765+00:00"
-    },
-    {
-      "category": "stock_move",
-      "severity": "medium",
-      "company": "Toast",
-      "headline": "Toast (TOST) stock down 7.8% over the past week",
-      "url": "https://finance.yahoo.com/quote/TOST",
-      "source": "Yahoo Finance",
-      "date": "2026-12-11T10:33:46.208765+00:00",
-      "par_relevance": 3,
-      "note": "-7.8% 1W",
-      "detected_at": "2026-12-11T10:33:46.208765+00:00"
-    },
-    {
-      "category": "stock_move",
-      "severity": "medium",
-      "company": "NCR Voyix",
-      "headline": "NCR Voyix (VYX) stock down 10.3% over the past week",
-      "url": "https://finance.yahoo.com/quote/VYX",
-      "source": "Yahoo Finance",
-      "date": "2026-12-11T10:33:46.208765+00:00",
-      "par_relevance": 3,
-      "note": "-10.3% 1W",
-      "detected_at": "2026-12-11T10:33:46.208765+00:00"
-    },
-    {
-      "category": "stock_move",
-      "severity": "medium",
-      "company": "Shift4",
-      "headline": "Shift4 (FOUR) stock down 8.8% over the past week",
-      "url": "https://finance.yahoo.com/quote/FOUR",
-      "source": "Yahoo Finance",
-      "date": "2026-12-11T10:33:46.208765+00:00",
-      "par_relevance": 3,
-      "note": "-8.8% 1W",
-      "detected_at": "2026-12-11T10:33:46.208765+00:00"
+      "detected_at": "2026-12-12T04:01:35.123256+00:00"
     },
     {
       "category": "stock_move",
       "severity": "medium",
       "company": "Global Payments",
-      "headline": "Global Payments (GPN) stock down 8.3% over the past week",
+      "headline": "Global Payments (GPN) stock down 7.2% over the past week",
       "url": "https://finance.yahoo.com/quote/GPN",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T10:33:46.208765+00:00",
+      "date": "2026-12-12T04:01:35.123256+00:00",
       "par_relevance": 3,
-      "note": "-8.3% 1W",
-      "detected_at": "2026-12-11T10:33:46.208765+00:00"
+      "note": "-7.2% 1W",
+      "detected_at": "2026-12-12T04:01:35.123256+00:00"
     },
     {
       "category": "stock_move",
       "severity": "medium",
       "company": "Fiserv",
-      "headline": "Fiserv (FISV) stock down 9.7% over the past week",
+      "headline": "Fiserv (FISV) stock down 11.1% over the past week",
       "url": "https://finance.yahoo.com/quote/FISV",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T10:33:46.208765+00:00",
+      "date": "2026-12-12T04:01:35.123256+00:00",
       "par_relevance": 3,
-      "note": "-9.7% 1W",
-      "detected_at": "2026-12-11T10:33:46.208765+00:00"
+      "note": "-11.1% 1W",
+      "detected_at": "2026-12-12T04:01:35.123256+00:00"
     }
   ]
 }
