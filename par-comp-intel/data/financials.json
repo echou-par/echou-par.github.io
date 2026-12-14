@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14T05:13:48.399715+00:00",
+  "updated": "2026-12-14T14:46:39.552222+00:00",
   "tickers": {
     "PAR": {
       "ticker": "PAR",
       "company": "PAR",
-      "price": 23.39,
-      "market_cap": 967659264.0,
+      "price": 23.665,
+      "market_cap": 979036224.0,
       "ttm_revenue": 514592000.0,
       "ttm_ebitda": -17673000.0,
       "ttm_gross_profit": 224510000.0,
@@ -14,7 +14,7 @@
       "gross_margin": 0.43629003,
       "enterprise_value": 1305054208.0,
       "trailing_pe": null,
-      "forward_pe": 17.764513,
+      "forward_pe": 17.973373,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -174,8 +174,8 @@
     "TOST": {
       "ticker": "TOST",
       "company": "Toast",
-      "price": 33.19,
-      "market_cap": 19283388416.0,
+      "price": 34.02,
+      "market_cap": 19765620736.0,
       "ttm_revenue": 7152000000.0,
       "ttm_ebitda": 573000000.0,
       "ttm_gross_profit": 1935000064.0,
@@ -183,8 +183,8 @@
       "ebitda_margin": 0.08012,
       "gross_margin": 0.27055,
       "enterprise_value": 17398390784.0,
-      "trailing_pe": 36.472527,
-      "forward_pe": 18.735111,
+      "trailing_pe": 37.384613,
+      "forward_pe": 19.172787,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -340,8 +340,8 @@
     "DASH": {
       "ticker": "DASH",
       "company": "DoorDash",
-      "price": 172.37,
-      "market_cap": 75149238272.0,
+      "price": 177.0598,
+      "market_cap": 77193879552.0,
       "ttm_revenue": 17061000192.0,
       "ttm_ebitda": 1710000000.0,
       "ttm_gross_profit": 8984999936.0,
@@ -349,8 +349,8 @@
       "ebitda_margin": 0.10023,
       "gross_margin": 0.52664,
       "enterprise_value": 72475238400.0,
-      "trailing_pe": 71.52282,
-      "forward_pe": 22.601425,
+      "trailing_pe": 73.468796,
+      "forward_pe": 23.21636,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -509,8 +509,8 @@
     "VYX": {
       "ticker": "VYX",
       "company": "NCR Voyix",
-      "price": 9.07,
-      "market_cap": 1232252928.0,
+      "price": 9.1335,
+      "market_cap": 1240880128.0,
       "ttm_revenue": 2406000128.0,
       "ttm_ebitda": 276000000.0,
       "ttm_gross_profit": 668000000.0,
@@ -518,8 +518,8 @@
       "ebitda_margin": 0.114709996,
       "gross_margin": 0.27763999,
       "enterprise_value": 2471252992.0,
-      "trailing_pe": 17.784313,
-      "forward_pe": 8.375967,
+      "trailing_pe": 18.267,
+      "forward_pe": 8.434608,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -675,8 +675,8 @@
     "LSPD": {
       "ticker": "LSPD",
       "company": "Lightspeed",
-      "price": 9.45,
-      "market_cap": 1220020224.0,
+      "price": 9.53,
+      "market_cap": 1230348416.0,
       "ttm_revenue": 1249634048.0,
       "ttm_ebitda": -32737000.0,
       "ttm_gross_profit": 543998976.0,
@@ -685,7 +685,7 @@
       "gross_margin": 0.43533,
       "enterprise_value": 897669440.0,
       "trailing_pe": null,
-      "forward_pe": 9.461353,
+      "forward_pe": 9.54145,
       "income_statement_annual": [
         {
           "endDate": "2026-03-31",
@@ -837,8 +837,8 @@
     "FOUR": {
       "ticker": "FOUR",
       "company": "Shift4",
-      "price": 40.19,
-      "market_cap": 3011996928.0,
+      "price": 40.78,
+      "market_cap": 3056214016.0,
       "ttm_revenue": 4924000256.0,
       "ttm_ebitda": 906000000.0,
       "ttm_gross_profit": 1747000064.0,
@@ -846,8 +846,8 @@
       "ebitda_margin": 0.184,
       "gross_margin": 0.35479,
       "enterprise_value": 8424996864.0,
-      "trailing_pe": 49.012196,
-      "forward_pe": 7.121189,
+      "trailing_pe": 49.13253,
+      "forward_pe": 7.242014,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -996,8 +996,8 @@
     "XYZ": {
       "ticker": "XYZ",
       "company": "Block (Square)",
-      "price": 74.63,
-      "market_cap": 45115473920.0,
+      "price": 76.255,
+      "market_cap": 46097821696.0,
       "ttm_revenue": 25646370816.0,
       "ttm_ebitda": 1575452032.0,
       "ttm_gross_profit": 12234422272.0,
@@ -1005,8 +1005,8 @@
       "ebitda_margin": 0.06143,
       "gross_margin": 0.47704,
       "enterprise_value": 44369190912.0,
-      "trailing_pe": 98.197365,
-      "forward_pe": 13.863938,
+      "trailing_pe": 100.335526,
+      "forward_pe": 14.112018,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -1166,8 +1166,8 @@
     "GPN": {
       "ticker": "GPN",
       "company": "Global Payments",
-      "price": 86.78,
-      "market_cap": 22965094400.0,
+      "price": 88.05,
+      "market_cap": 23301183488.0,
       "ttm_revenue": 11493521408.0,
       "ttm_ebitda": 4947757056.0,
       "ttm_gross_profit": 7077282816.0,
@@ -1175,8 +1175,8 @@
       "ebitda_margin": 0.43048,
       "gross_margin": 0.61576,
       "enterprise_value": 41936240640.0,
-      "trailing_pe": 154.96428,
-      "forward_pe": 5.351353,
+      "trailing_pe": 157.23215,
+      "forward_pe": 5.439252,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -1325,8 +1325,8 @@
     "FISV": {
       "ticker": "FISV",
       "company": "Fiserv",
-      "price": 48.66,
-      "market_cap": 25889441792.0,
+      "price": 49.385,
+      "market_cap": 26275174400.0,
       "ttm_revenue": 20799000000.0,
       "ttm_ebitda": 3988000000.0,
       "ttm_gross_profit": 11390000000.0,
@@ -1335,7 +1335,7 @@
       "gross_margin": 0.547622481850089,
       "enterprise_value": null,
       "trailing_pe": null,
-      "forward_pe": 6.117246,
+      "forward_pe": 6.208389,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
@@ -1484,8 +1484,8 @@
     "UBER": {
       "ticker": "UBER",
       "company": "Uber",
-      "price": 60.37,
-      "market_cap": 123269390336.0,
+      "price": 61.57,
+      "market_cap": 125719666688.0,
       "ttm_revenue": 56526000128.0,
       "ttm_ebitda": 7831000064.0,
       "ttm_gross_profit": 23424999424.0,
@@ -1493,8 +1493,8 @@
       "ebitda_margin": 0.13854,
       "gross_margin": 0.41441002,
       "enterprise_value": 132242382848.0,
-      "trailing_pe": 36.36747,
-      "forward_pe": 13.709486,
+      "trailing_pe": 36.217648,
+      "forward_pe": 13.981679,
       "income_statement_annual": [
         {
           "endDate": "2025-12-31",
