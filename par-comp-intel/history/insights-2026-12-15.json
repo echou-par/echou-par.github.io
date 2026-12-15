@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "weekday": "Tuesday",
   "first_seen": "2026-12-15T10:53:46.168647+00:00",
-  "last_updated": "2026-12-15T11:35:16.852396+00:00",
+  "last_updated": "2026-12-15T11:55:48.396779+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: DoorDash, Toast appeared together in coverage \u2014 \"Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News\"",
@@ -27,7 +27,7 @@
       "first_detected": "2026-12-15T10:53:46.168647+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - www.fastcasual.com\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - www.fastcasual.com\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - www.fastcasual.com",
@@ -71,7 +71,7 @@
       "first_detected": "2026-12-15T10:53:46.168647+00:00"
     },
     {
-      "text": "DoorDash shows concentrated campaign activity \u2014 5 tracked campaign items this cycle. Latest: \"Green Lake restaurant named among America\u2019s favorite delivery spots by DoorDash - MyNorthwest.com\"",
+      "text": "DoorDash shows concentrated campaign activity \u2014 4 tracked campaign items this cycle. Latest: \"Green Lake restaurant named among America\u2019s favorite delivery spots by DoorDash - MyNorthwest.com\"",
       "sources": [
         {
           "title": "Green Lake restaurant named among America\u2019s favorite delivery spots by DoorDash - MyNorthwest.com",
@@ -93,7 +93,7 @@
       "first_detected": "2026-12-15T10:53:46.168647+00:00"
     },
     {
-      "text": "PAR shows concentrated financial/market activity \u2014 9 tracked financial/market items this cycle. Latest: \"Aeva Technologies, Taboola, PAR Technology, Concentrix, and Insperity stocks trade down, what you need to know - StockStory\"",
+      "text": "PAR shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"Aeva Technologies, Taboola, PAR Technology, Concentrix, and Insperity stocks trade down, what you need to know - StockStory\"",
       "sources": [
         {
           "title": "Aeva Technologies, Taboola, PAR Technology, Concentrix, and Insperity stocks trade down, what you need to know - StockStory",
@@ -157,40 +157,62 @@
       ],
       "company": "Global Payments",
       "first_detected": "2026-12-15T11:35:16.852396+00:00"
+    },
+    {
+      "text": "Uber Eats shows concentrated partnership activity \u2014 5 tracked partnership items this cycle. Latest: \"Uber Eats Is Coming For Spotify Wrapped With Customized Year-End Freebies & Deals - Delish\"",
+      "sources": [
+        {
+          "title": "Uber Eats Is Coming For Spotify Wrapped With Customized Year-End Freebies & Deals - Delish",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFWWUteFVqcVVjd2pkNGl3SkJlY0tuaWZlZ25TaVZiNGw0VU43Qjl2d0RxS2VUak1YdWhqSUJxRTBuRXhWa0FzamtNbGZOdzE1UXpabDRZMzlGX2NhYzExSWlQWWZnazhtV0VHWkZXQXNQU1hqMlVSX3ZJcw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Uber Eats partners with Owner to offer AI-generated websites - Nation\u2019s Restaurant News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHZPcVM1UldQNVlzWnM2TnRsZ0MzOVAzVDJCaGdIWk9xVEtWeV9PZlItQlNFYWtPQllBeEJoaFV0Sm9EUFBySUlnYUtici1mNTZZRnpGSnUwN0ZmYkxQN0JENklhVFZqTDZEV2xXbDIyaXpNTGRXcXA0eDU1bklPYnQzUWdvNWY2azZoUkJDX2RaQ1RoS2xMb1ZkcEhmYnVoV2FMdQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Amazon announces partnership with Uber Eats offering Prime members $0 delivery - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0UGlnTndPV0J3UFh3U3ktM2tBa1pPWjZNT3pqX1B6Y0NKUEQwNVI4elZBUHBheWNjbFJNSXhYWFdCMFFCeVhHbkNMb19aMDFqbmpRMXlaVFBORjE5OGxma0hSa3FTLUxEbDB1ZDBKdUxOWF80YnhaSg?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Uber Eats",
+      "first_detected": "2026-12-15T11:55:48.396779+00:00"
     }
   ],
   "most_mentioned": [
     {
-      "company": "Deliverect",
-      "count": 51
+      "company": "DoorDash",
+      "count": 19
     },
     {
       "company": "SpotOn",
-      "count": 36
+      "count": 17
     },
     {
-      "company": "Lightspeed",
-      "count": 35
+      "company": "Deliverect",
+      "count": 16
     },
     {
-      "company": "DoorDash",
-      "count": 29
-    },
-    {
-      "company": "Paytronix",
-      "count": 26
+      "company": "Olo",
+      "count": 16
     },
     {
       "company": "TouchBistro",
-      "count": 26
+      "count": 16
     },
     {
-      "company": "Tillster",
-      "count": 25
+      "company": "Lightspeed",
+      "count": 15
     },
     {
-      "company": "Sparkfly",
-      "count": 25
+      "company": "PAR",
+      "count": 15
+    },
+    {
+      "company": "NCR Voyix",
+      "count": 15
     }
   ]
 }
