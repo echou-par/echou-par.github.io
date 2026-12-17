@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "weekday": "Thursday",
   "first_seen": "2026-12-17T10:26:37.725490+00:00",
-  "last_updated": "2026-12-17T18:31:04.807403+00:00",
+  "last_updated": "2026-12-17T19:12:00.100878+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Square appeared together in coverage \u2014 \"Block could beat Square\u2019s new volume growth targets, UBS analysis suggests - Proactive financial news\"",
@@ -137,16 +137,16 @@
       "first_detected": "2026-12-17T10:26:37.725490+00:00"
     },
     {
-      "text": "Shift4 shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo! Finance Canada\"",
+      "text": "Shift4 shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Shift4 Payments (FOUR) Stock Looks Stretched As Shares Fell 49% - Yahoo Finance\"",
       "sources": [
-        {
-          "title": "Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1hGUVRPcENpZF9acTFjeldPZW5hSEFXUHA2cGpKRnZocnJTTWNDdGRhVmRwaG5fS2w3SUVzd0ZFSFNLVnYtTXowbjFRbVZLYTRFbGZKdXZQOGJRX3FYSjhoSUZ1aHprMTVzVGY0cG9Nd1k0cU5WT3R4NUYwVWVYd192VUZzQkRZeDhvNXR4RDZmMk0?oc=5",
-          "source": "Google News"
-        },
         {
           "title": "Shift4 Payments (FOUR) Stock Looks Stretched As Shares Fell 49% - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3lWeURCdWNmZ184aXk1d3E4aUVfRjhxa0pSSkNSb3ppM0l6b1pkbUtLSFRYUG8tdU1YU3FqZHJDcXo2ZFV3S1RBSlBxbG15WGhoTUdrYS1EUjJmZEFuVlIxQURMRkZ4RnBfQ0NfcGJIUzI5ZDNkcnQ2bUYwREZtcFVONVZ2cDNoUmhxYVVLUFVLTktLel96ZnZTdlBWUQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "What Shift4 Payments (FOUR) Said on Its Q3 Earnings Call - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDV5c3c5Rk9NcEJVYVU0YzVjN3Bkck84dTRET21rZHZwM09CYXZfLWJOOTEwMG1yem9ZVlpmdDhPWnpILTAzaWxqLXVSQkxTcjVtYlhFZ3V6T2k5UFRJZEtXdF92eDFfNlh1SU5MRmg3MWdxTFE5SEY0X2tURWdGRVVqcnJEODltMGtab0pmN0xVekFlREpzdQ?oc=5",
           "source": "Google News"
         },
         {
@@ -166,7 +166,11 @@
     },
     {
       "company": "SpotOn",
-      "count": 33
+      "count": 35
+    },
+    {
+      "company": "Lightspeed",
+      "count": 32
     },
     {
       "company": "DoorDash",
@@ -186,10 +190,6 @@
     },
     {
       "company": "Global Payments",
-      "count": 25
-    },
-    {
-      "company": "Olo",
       "count": 25
     }
   ]
