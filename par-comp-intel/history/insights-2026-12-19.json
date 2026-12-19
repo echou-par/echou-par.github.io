@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "weekday": "Saturday",
   "first_seen": "2026-12-19T07:40:20.106962+00:00",
-  "last_updated": "2026-12-19T17:43:44.409555+00:00",
+  "last_updated": "2026-12-19T18:16:11.853351+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -27,7 +27,7 @@
       "first_detected": "2026-12-19T07:40:20.106962+00:00"
     },
     {
-      "text": "Uber Eats shows concentrated partnership activity \u2014 11 tracked partnership items this cycle. Latest: \"Olive Garden signs exclusive Uber delivery deal - Restaurant Dive\"",
+      "text": "Uber Eats shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Olive Garden signs exclusive Uber delivery deal - Restaurant Dive\"",
       "sources": [
         {
           "title": "Olive Garden signs exclusive Uber delivery deal - Restaurant Dive",
@@ -93,7 +93,7 @@
       "first_detected": "2026-12-19T07:40:20.106962+00:00"
     },
     {
-      "text": "Toast shows concentrated financial/market activity \u2014 9 tracked financial/market items this cycle. Latest: \"Toast, Inc. (TOST34.SA) stock price, news, quote and history - Yahoo Finance UK\"",
+      "text": "Toast shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Toast, Inc. (TOST34.SA) stock price, news, quote and history - Yahoo Finance UK\"",
       "sources": [
         {
           "title": "Toast, Inc. (TOST34.SA) stock price, news, quote and history - Yahoo Finance UK",
@@ -138,17 +138,17 @@
       "first_detected": "2026-12-19T13:58:33.269896+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 9 tracked partnership items this cycle. Latest: \"McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Deliverect Partners with McDonald\u2019s to Support McDelivery\u00ae Operations in Key Markets - Nation\u2019s Restaurant News\"",
       "sources": [
+        {
+          "title": "Deliverect Partners with McDonald\u2019s to Support McDelivery\u00ae Operations in Key Markets - Nation\u2019s Restaurant News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTksydGdXTWFSbEtyV0N3VXpfYkllSktsb0hPUU9kSEUxU0JMS2RqYkllZ1pfdkhjT2dLNEc2aHV1TURSU0Q3aW1sZkJTWjdKczFMeFJXTFNoTGtSRHA3QnpBTjdTemU5LUE2RmVKZkF5S3Vfak1sRkc0a2s0QmZxc2FPZTBQRVoxdmI0WXRXVHBRXzVweUp4OF9jdVVxeUJuZXZ4cWtGNUxYdXhOUnB4ZHFvNzhNcWRv?oc=5",
+          "source": "Google News"
+        },
         {
           "title": "McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGpFWUhySW5KQ0h0RFhna0RYRkc4azBhQ2FuREptZGFWVU4wRkJLMTNsQU5RZWEwRU1OSEQxZHdEWnFjNHhyei10UUdVZVlDc0RwNzExeFE4TVFIcDFvaWdnSHBONVVUMlRZWVhQR0dwVXpja2NQQnNtZ3JTU3JqbU94WS1oQTc4MmtwN3FQLW1aTmthNGZSMXZjRWEwOEJU?oc=5",
           "source": "Google News"
-        },
-        {
-          "title": "Deliverect Partners with McDonald\u2019s to Support McDelivery\u00ae Operations in Key Markets - Deliverect",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTURhTWd2RWgtSHVmbFR0SnFQOUpZUjh2dGgxbHE5ejlmUEJVX0haUUw2RHYxTmhuTkRGdEszeldmNWlSdDV6U0ZDR25lcWZSS2c0Rjk5NVJGd1M0MkRTNm00Rng0QXA2dTBocFdTNmg3QW5YdGJGQjZKSGZjT3k5bjI1UGJ4TUdsNjQ4V0dyaVNSV2hBS1pNSGJrNEs3ZC1GTGFWNGp3?oc=5",
-          "source": "Google News (deliverect.com)"
         },
         {
           "title": "Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual",
@@ -184,36 +184,36 @@
   ],
   "most_mentioned": [
     {
-      "company": "Deliverect",
-      "count": 48
-    },
-    {
-      "company": "SpotOn",
-      "count": 33
-    },
-    {
-      "company": "Lightspeed",
-      "count": 31
-    },
-    {
       "company": "DoorDash",
-      "count": 29
+      "count": 19
+    },
+    {
+      "company": "PAR",
+      "count": 17
     },
     {
       "company": "Uber Eats",
-      "count": 26
+      "count": 16
     },
     {
       "company": "TouchBistro",
-      "count": 26
+      "count": 16
     },
     {
-      "company": "Sparkfly",
-      "count": 26
+      "company": "Olo",
+      "count": 16
     },
     {
-      "company": "Paytronix",
-      "count": 25
+      "company": "SpotOn",
+      "count": 16
+    },
+    {
+      "company": "Fiserv",
+      "count": 15
+    },
+    {
+      "company": "ItsaCheckmate",
+      "count": 15
     }
   ]
 }
