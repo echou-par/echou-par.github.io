@@ -1,21 +1,33 @@
 {
-  "updated": "2026-12-21T06:06:54.162260+00:00",
-  "total": 1,
+  "updated": "2026-12-21T16:00:10.071421+00:00",
+  "total": 2,
   "by_category": {
-    "regulatory": 1
+    "stock_move": 2
   },
   "alerts": [
     {
-      "category": "regulatory",
+      "category": "stock_move",
       "severity": "medium",
       "company": "Toast",
-      "headline": "Toast: The FTC Lawsuit Does Not Threaten The Real Moat (NYSE:TOST) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVByOHh2eW04dzNOVENpWDluVEJhQ1AzZDZiOUd1bmIwdXpxVHFfMGVvWDRwaUh2MDhDYmNNYzdieWhndXFFUFRCMkx4cE9ESmtOakRMbVlRTVdtaWd5Zk5iNFlYcjV6blB0SnlKM2x6RkFvcmVEcWlsbmFuSVNjZVNNb3ZxUEd4czVVcURYYVFuSXZLSkdjYw?oc=5",
-      "source": "Google News",
-      "date": "Fri, 18 Dec 2026 17:02:42 GMT",
+      "headline": "Toast (TOST) stock up 8.6% over the past week",
+      "url": "https://finance.yahoo.com/quote/TOST",
+      "source": "Yahoo Finance",
+      "date": "2026-12-21T16:00:10.071421+00:00",
       "par_relevance": 3,
-      "note": null,
-      "detected_at": "2026-12-21T06:06:54.162260+00:00"
+      "note": "+8.6% 1W",
+      "detected_at": "2026-12-21T16:00:10.071421+00:00"
+    },
+    {
+      "category": "stock_move",
+      "severity": "medium",
+      "company": "Shift4",
+      "headline": "Shift4 (FOUR) stock up 8.1% over the past week",
+      "url": "https://finance.yahoo.com/quote/FOUR",
+      "source": "Yahoo Finance",
+      "date": "2026-12-21T16:00:10.071421+00:00",
+      "par_relevance": 3,
+      "note": "+8.1% 1W",
+      "detected_at": "2026-12-21T16:00:10.071421+00:00"
     }
   ]
 }
