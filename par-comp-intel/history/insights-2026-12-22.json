@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "weekday": "Tuesday",
   "first_seen": "2026-12-22T11:15:43.043647+00:00",
-  "last_updated": "2026-12-22T20:29:01.586472+00:00",
+  "last_updated": "2026-12-22T23:28:22.957269+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -49,7 +49,7 @@
       "first_detected": "2026-12-22T11:15:43.043647+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire",
@@ -62,9 +62,9 @@
           "source": "Google News"
         },
         {
-          "title": "Deliverect Partners with McDonald\u2019s to Support McDelivery\u00ae Operations in Key Markets - Deliverect",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTURhTWd2RWgtSHVmbFR0SnFQOUpZUjh2dGgxbHE5ejlmUEJVX0haUUw2RHYxTmhuTkRGdEszeldmNWlSdDV6U0ZDR25lcWZSS2c0Rjk5NVJGd1M0MkRTNm00Rng0QXA2dTBocFdTNmg3QW5YdGJGQjZKSGZjT3k5bjI1UGJ4TUdsNjQ4V0dyaVNSV2hBS1pNSGJrNEs3ZC1GTGFWNGp3?oc=5",
-          "source": "Google News (deliverect.com)"
+          "title": "Deliverect Partners with McDonald\u2019s to Support McDelivery\u00ae Operations in Key Markets - Newswav",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNck9vVFJoWnRFRDJETVhwcUl6MjZsSnVpRmUwZmZBMmhxV0JYN1BaREI1TUNuMnlDQ01Lcm8yMDR3d2JzWGdXY0lmcWhrcHN1ekFqOXpkVG40dW9mZDd3YjBZeUotcVhQUHNzeGF3SHhZRVFTNmczQmJSd3hCSGVTclFGM2JUNnhZMlpmak1BcU00ZzdQRVVqcXp2UG40dU4zSTUyWFZyb2Y0YzV1eWhtVTZWZkViQUk?oc=5",
+          "source": "Google News"
         }
       ],
       "company": "Deliverect",
@@ -223,40 +223,57 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-22T19:57:36.471155+00:00"
+    },
+    {
+      "text": "Shift4 (FOUR) stock gained 8.9% over the past week \u2014 material weekly move relative to broader cohort.",
+      "sources": [
+        {
+          "title": "Shift4 Picks up Sweden\u2019s Westpay for $19.3 Million - Digital Transactions",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPenV2R2R4WjVKcDh1WEdJcWxnbXBVS3UySTYwdWhZbkVCaEowcVR2V2ZrbmRSV0VZRVZmMDdRa3RzZFdkeHJuQ1VJQTRILWJzLUQzUlV0a0pXcEotOVdiY3AxUnUzQjZ1U0R5WGNEZnRGYzB1YXJZQk5HWVN5bWgtU2pHVGNJUG5xLXdMSnR3?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Payments Processor Shift4 To Buy Swedish Rival For $19M - Law360",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHZOLVBIS0JEMkFWV2ZCSXJ1RmhhS2FJT3d1ZWZSaU05YTlGdWtlRExmemEtS2M2clRyclpsdURqcHFzRmo3a2k2ZjdnUmxZbGdPREdhQ1g4QWQ1X2lKMkhBLXU2OENOZnZSX3VFYWFKN0Nvb29OWElIcVg0TEFrdkZPTVBPVGViSjEwWWFvMDlrWlp5UzJza3Vn0gFWQVVfeXFMTXdjNU1DZXNsWHVlOUxHcVBpUFJpNjg3VUpoRkVoVXdxSW1CVDd6QmoyamJyeXFXbkVaMFpIQTJSdzN0cVkxN3IydTU3Q2l0NGpjd0tKS3c?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Shift4",
+      "first_detected": "2026-12-22T23:28:22.957269+00:00"
     }
   ],
   "most_mentioned": [
     {
-      "company": "Deliverect",
-      "count": 49
-    },
-    {
-      "company": "Lightspeed",
-      "count": 33
-    },
-    {
-      "company": "SpotOn",
-      "count": 33
-    },
-    {
       "company": "DoorDash",
-      "count": 28
+      "count": 19
+    },
+    {
+      "company": "PAR",
+      "count": 18
     },
     {
       "company": "Uber Eats",
-      "count": 26
+      "count": 16
+    },
+    {
+      "company": "SpotOn",
+      "count": 16
     },
     {
       "company": "TouchBistro",
-      "count": 26
+      "count": 16
+    },
+    {
+      "company": "Olo",
+      "count": 16
     },
     {
       "company": "Sparkfly",
-      "count": 26
+      "count": 16
     },
     {
-      "company": "Paytronix",
-      "count": 25
+      "company": "Shift4",
+      "count": 15
     }
   ]
 }
