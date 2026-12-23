@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "weekday": "Wednesday",
   "first_seen": "2026-12-23T11:19:08.369776+00:00",
-  "last_updated": "2026-12-23T19:38:49.248654+00:00",
+  "last_updated": "2026-12-23T20:04:49.206639+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -196,6 +196,28 @@
       ],
       "company": "TalonOne",
       "first_detected": "2026-12-23T19:38:49.248654+00:00"
+    },
+    {
+      "text": "Toast shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Toast, Inc. (TOST) Stock Forecasts - Yahoo! Finance Canada\"",
+      "sources": [
+        {
+          "title": "Toast, Inc. (TOST) Stock Forecasts - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQano3YXhZX05EVkVVUjJFT1NXeFB4YWRzYnlpYTV1cFdiX1h3T0FwNnpHSXZhd19aTzctejdDU3FLbUhrTkxyR3FpSkg0SW5Rb2FnUHFxLV9Nd1RVeVJZcXo4bER6dWkydlVYZ0drcmxHTGdpdmxwd0lfcXMxeDNHOHp6NzZqNUtzbG5XR09ycHc3cjQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Toast, Inc. (TOST) Stock Price and Data - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wMXZUWWFlQmRhOWNEcEdSOG43MXdvdFJyQXNjOF90bG9GOVliYzJRajA1QnMxVjRBeXM0SnlOSTZLMFltZkNSTXlSZDUyQlE0ck16TWQydVZkMUpPZDFpWnlwZk12bjh4?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Toast, Inc. (TOST34.SA) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JbEM0OEhfa1VVZFN3M0VaTjJwN3FtUHNVSU9jSWYtVDRtSFlFdnE3aWVVYk5ZeXRNZm1mcmF5Y0piSFEwX1hmaXlZTVVFUWZmQjZxVzg0ZUZSMXVGdW1PX3JFZm1HQjBR?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Toast",
+      "first_detected": "2026-12-23T20:04:49.206639+00:00"
     }
   ],
   "most_mentioned": [
