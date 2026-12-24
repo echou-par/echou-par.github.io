@@ -1,9 +1,8 @@
 {
-  "updated": "2026-12-23T23:25:57.385378+00:00",
-  "total": 2,
+  "updated": "2026-12-24T03:38:14.064156+00:00",
+  "total": 1,
   "by_category": {
-    "regulatory": 1,
-    "stock_move": 1
+    "regulatory": 1
   },
   "alerts": [
     {
@@ -16,19 +15,7 @@
       "date": "Fri, 18 Dec 2026 17:02:42 GMT",
       "par_relevance": 3,
       "note": null,
-      "detected_at": "2026-12-23T23:25:57.385378+00:00"
-    },
-    {
-      "category": "stock_move",
-      "severity": "medium",
-      "company": "Shift4",
-      "headline": "Shift4 (FOUR) stock up 8.7% over the past week",
-      "url": "https://finance.yahoo.com/quote/FOUR",
-      "source": "Yahoo Finance",
-      "date": "2026-12-23T23:25:57.385378+00:00",
-      "par_relevance": 3,
-      "note": "+8.7% 1W",
-      "detected_at": "2026-12-23T23:25:57.385378+00:00"
+      "detected_at": "2026-12-24T03:38:14.064156+00:00"
     }
   ]
 }
