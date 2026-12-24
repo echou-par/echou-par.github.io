@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "weekday": "Thursday",
   "first_seen": "2026-12-24T11:17:56.544784+00:00",
-  "last_updated": "2026-12-24T20:08:25.735265+00:00",
+  "last_updated": "2026-12-24T22:40:34.133872+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -27,7 +27,7 @@
       "first_detected": "2026-12-24T11:17:56.544784+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire",
@@ -115,7 +115,7 @@
       "first_detected": "2026-12-24T11:17:56.544784+00:00"
     },
     {
-      "text": "NCR Voyix shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada\"",
+      "text": "NCR Voyix shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada\"",
       "sources": [
         {
           "title": "NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada",
@@ -196,40 +196,52 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-24T19:35:38.202103+00:00"
+    },
+    {
+      "text": "Risk signal \u2014 Toast: \"Toast: The FTC Lawsuit Does Not Threaten The Real Moat (NYSE:TOST) - Seeking Alpha\"",
+      "sources": [
+        {
+          "title": "Toast: The FTC Lawsuit Does Not Threaten The Real Moat (NYSE:TOST) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVByOHh2eW04dzNOVENpWDluVEJhQ1AzZDZiOUd1bmIwdXpxVHFfMGVvWDRwaUh2MDhDYmNNYzdieWhndXFFUFRCMkx4cE9ESmtOakRMbVlRTVdtaWd5Zk5iNFlYcjV6blB0SnlKM2x6RkFvcmVEcWlsbmFuSVNjZVNNb3ZxUEd4czVVcURYYVFuSXZLSkdjYw?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Toast",
+      "first_detected": "2026-12-24T22:40:34.133872+00:00"
     }
   ],
   "most_mentioned": [
     {
-      "company": "Deliverect",
-      "count": 51
+      "company": "DoorDash",
+      "count": 19
     },
     {
-      "company": "Lightspeed",
-      "count": 33
+      "company": "PAR",
+      "count": 17
+    },
+    {
+      "company": "Deliverect",
+      "count": 16
     },
     {
       "company": "SpotOn",
-      "count": 33
-    },
-    {
-      "company": "DoorDash",
-      "count": 29
+      "count": 16
     },
     {
       "company": "TouchBistro",
-      "count": 26
+      "count": 16
     },
     {
       "company": "Sparkfly",
-      "count": 26
+      "count": 16
     },
     {
-      "company": "Olo",
-      "count": 25
+      "company": "Fiserv",
+      "count": 15
     },
     {
-      "company": "Paytronix",
-      "count": 25
+      "company": "NCR Voyix",
+      "count": 15
     }
   ]
 }
