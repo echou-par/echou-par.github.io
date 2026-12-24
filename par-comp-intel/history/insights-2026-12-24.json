@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "weekday": "Thursday",
   "first_seen": "2026-12-24T11:17:56.544784+00:00",
-  "last_updated": "2026-12-24T11:17:56.544784+00:00",
+  "last_updated": "2026-12-24T17:53:54.968586+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -49,11 +49,11 @@
       "first_detected": "2026-12-24T11:17:56.544784+00:00"
     },
     {
-      "text": "Uber Eats shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Is Uber Stock Worth Betting on Following the Darden Partnership? - TradingView\"",
+      "text": "Uber Eats shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - TradingView\"",
       "sources": [
         {
-          "title": "Is Uber Stock Worth Betting on Following the Darden Partnership? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjcySU04MTllSHl6ZUd0Tjc1T3d6RW44ZmhsNllqMlJ4bXBxY0t0SjJ0VkdJdlpFaEN0RkhESHdDeGVRaWJfeUhTUkZqQWNydUw1NVZRNXV2M3NqeTZVLUJMa0drRFdLMTlLNFNxTkhlWXN4aG9EN1ZzNFB2dW5iZFZub2VFVllvWXByM0xQN0ZiZTM1Q0ptS21vb1E3X1dTR0NrbHpaOUdMTkRHVzZ1OC1nVXFRUTlObk5V?oc=5",
+          "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2xuRUprUERwSjJSRmRoYVdSbzUta2tYWUUzVEVHSlBsMjFjUDdORkx3bnVFcjJpT2tlc01NbUJRbnE0cDVaU1JUX2V5LXo4NzJXNmt3M0l1OW5iTTFrOWk0a2NXQnljU3RNZFNIeWFmSlY3bmpwQmxVSS16emRRdFJnX2std1ZuMEhtRVBObnVJdjRpeXgyMDljai1qeUlrSlcta1Z5M2RCY2FfempNVDZsVm4tbmdNV0JNWFd0eUFPei1UajNmUnFycmFUWFE?oc=5",
           "source": "Google News"
         },
         {
@@ -93,7 +93,7 @@
       "first_detected": "2026-12-24T11:17:56.544784+00:00"
     },
     {
-      "text": "Shift4 shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo Finance\"",
+      "text": "Shift4 shows concentrated financial/market activity \u2014 5 tracked financial/market items this cycle. Latest: \"Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo Finance\"",
       "sources": [
         {
           "title": "Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo Finance",
@@ -135,6 +135,23 @@
       ],
       "company": "NCR Voyix",
       "first_detected": "2026-12-24T11:17:56.544784+00:00"
+    },
+    {
+      "text": "Shift4 (FOUR) stock gained 5.1% over the past week \u2014 material weekly move relative to broader cohort.",
+      "sources": [
+        {
+          "title": "DA Davidson maintains Shift4 Payments at Buy, keeps price target at $68 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUphdXJQeEZZZE1hY19pTWJncHpQcEhOeUVKb0VQeFhsNDd2WFlJTEprZTIzYklHeWxjcXlYaXZvY2k1UVNjYzJ1Rm9aQnVqeFJwc0tqT0lVM0Z0SGVkVEtVT29jWlZGcHpLUy1lUkZiWTZWblcxYmx2Ri1XWl91MTluNkFHaVhDbm9XNE1SZWtwWU8zMHpwQ1Y4aHlIWkRpbm9obG5NdXAwSk54Yk92bVFzUUpweDFPbEh6azhNUW9panFzWHZnVmlBbw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUlpMRExNUUJwdU9iWlQ0MXJRZUJKTDdpOXExa3l6SGp6SlpSaTBNXzBkRDVfQWpMckE5RDBNcnZGOFRRMDA5eHNMNHV1Yld0OFR6bjNxMHFrLXc5MmZIQUljQnEzNUpZN2VoX1pJN3BpRWpjbXl4QzJ1SnM0MHNVOEV1Y2xhWDVVQ19CVjFPLXg?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Shift4",
+      "first_detected": "2026-12-24T17:53:54.968586+00:00"
     }
   ],
   "most_mentioned": [
@@ -148,10 +165,6 @@
     },
     {
       "company": "Deliverect",
-      "count": 16
-    },
-    {
-      "company": "Uber Eats",
       "count": 16
     },
     {
@@ -169,6 +182,10 @@
     {
       "company": "Sparkfly",
       "count": 16
+    },
+    {
+      "company": "Shift4",
+      "count": 15
     }
   ]
 }
