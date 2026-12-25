@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "weekday": "Friday",
   "first_seen": "2026-12-25T10:12:49.428377+00:00",
-  "last_updated": "2026-12-25T19:59:57.943502+00:00",
+  "last_updated": "2026-12-25T22:06:52.717139+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -27,7 +27,7 @@
       "first_detected": "2026-12-25T10:12:49.428377+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire",
@@ -225,40 +225,62 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-25T19:22:56.889303+00:00"
+    },
+    {
+      "text": "PAR shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"Par Technology CFO Bryan Menar sells $304,196 in company stock - Investing.com\"",
+      "sources": [
+        {
+          "title": "Par Technology CFO Bryan Menar sells $304,196 in company stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUxtUC13RUFvd1VUZzZsNlFiZXprSHpqMHhsRDNJUS1MZnlfTldJSjJ5bDEyZmg5QU9ZVkZNQVhPRzA2Sm9Nb1pnalgzcW1QV2tlUjFSd09hakhNYXZ4WW1yWDVaUnJRclQ3S2YwV1c5a25DUlFreTVNT0lGbmpCMlp0LU5HdFdEMmpFQjFBbEh0UWw1UENBZEZ3VVItTWhrWjUzeWJfUjdLVUhxUnQ5UFliTmRCeW5jRnJVWW55M1NuMjA?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "PAR: Par Technology Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sa01TWDhIelNDZzZYRDE3WnU3QUFTbzUyeUhhaHNFSkc5MFdUV2lJeG9aS2t6QWcxSnhXdFdmS19tUHhtcmlYMg?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Have Insiders Sold PAR Technology Shares Recently? - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQamF3anlQMC15ajN1S1BwNmt4bmdXM0IzNl9oSUNnREplZVFqRjhiaWg5QUt0WFItc01paTIyVUdmaHhUR0lxLWhaSmNBRE4ta0VSejJNaTUxS0ZaZ1lFWG1CSU1QX3ZrZVJ4N2U1ckJNV0JBcEdBSWttRms5V2F1cUtudUtacmEwYWoyZS1XS2lzbWZqZHpZSQ?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "PAR",
+      "first_detected": "2026-12-25T22:06:52.717139+00:00"
     }
   ],
   "most_mentioned": [
     {
+      "company": "DoorDash",
+      "count": 19
+    },
+    {
       "company": "Deliverect",
-      "count": 51
+      "count": 16
     },
     {
-      "company": "Lightspeed",
-      "count": 34
+      "company": "PAR",
+      "count": 16
     },
     {
-      "company": "SpotOn",
-      "count": 32
+      "company": "TouchBistro",
+      "count": 16
     },
     {
-      "company": "Paytronix",
-      "count": 25
-    },
-    {
-      "company": "Tillster",
-      "count": 25
+      "company": "Sparkfly",
+      "count": 16
     },
     {
       "company": "Global Payments",
-      "count": 24
+      "count": 15
     },
     {
-      "company": "TalonOne",
-      "count": 24
+      "company": "Fiserv",
+      "count": 15
     },
     {
-      "company": "NCR Voyix",
-      "count": 22
+      "company": "SpotOn",
+      "count": 15
     }
   ]
 }
