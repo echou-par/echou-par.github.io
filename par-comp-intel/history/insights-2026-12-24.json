@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "weekday": "Thursday",
   "first_seen": "2026-12-24T11:17:56.544784+00:00",
-  "last_updated": "2026-12-24T22:40:34.133872+00:00",
+  "last_updated": "2026-12-25T02:57:17.079392+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -49,7 +49,7 @@
       "first_detected": "2026-12-24T11:17:56.544784+00:00"
     },
     {
-      "text": "Uber Eats shows concentrated partnership activity \u2014 7 tracked partnership items this cycle. Latest: \"Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - TradingView\"",
+      "text": "Uber Eats shows concentrated partnership activity \u2014 6 tracked partnership items this cycle. Latest: \"Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - TradingView\"",
       "sources": [
         {
           "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - TradingView",
@@ -208,6 +208,28 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-24T22:40:34.133872+00:00"
+    },
+    {
+      "text": "PAR shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"Par Technology CFO Bryan Menar sells $304,196 in company stock - Investing.com\"",
+      "sources": [
+        {
+          "title": "Par Technology CFO Bryan Menar sells $304,196 in company stock - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUxtUC13RUFvd1VUZzZsNlFiZXprSHpqMHhsRDNJUS1MZnlfTldJSjJ5bDEyZmg5QU9ZVkZNQVhPRzA2Sm9Nb1pnalgzcW1QV2tlUjFSd09hakhNYXZ4WW1yWDVaUnJRclQ3S2YwV1c5a25DUlFreTVNT0lGbmpCMlp0LU5HdFdEMmpFQjFBbEh0UWw1UENBZEZ3VVItTWhrWjUzeWJfUjdLVUhxUnQ5UFliTmRCeW5jRnJVWW55M1NuMjA?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "PAR: Par Technology Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sa01TWDhIelNDZzZYRDE3WnU3QUFTbzUyeUhhaHNFSkc5MFdUV2lJeG9aS2t6QWcxSnhXdFdmS19tUHhtcmlYMg?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Have Insiders Sold PAR Technology Shares Recently? - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQamF3anlQMC15ajN1S1BwNmt4bmdXM0IzNl9oSUNnREplZVFqRjhiaWg5QUt0WFItc01paTIyVUdmaHhUR0lxLWhaSmNBRE4ta0VSejJNaTUxS0ZaZ1lFWG1CSU1QX3ZrZVJ4N2U1ckJNV0JBcEdBSWttRms5V2F1cUtudUtacmEwYWoyZS1XS2lzbWZqZHpZSQ?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "PAR",
+      "first_detected": "2026-12-25T02:57:17.079392+00:00"
     }
   ],
   "most_mentioned": [
@@ -216,11 +238,11 @@
       "count": 19
     },
     {
-      "company": "PAR",
-      "count": 17
+      "company": "Deliverect",
+      "count": 16
     },
     {
-      "company": "Deliverect",
+      "company": "PAR",
       "count": 16
     },
     {
@@ -232,15 +254,15 @@
       "count": 16
     },
     {
+      "company": "Olo",
+      "count": 16
+    },
+    {
       "company": "Sparkfly",
       "count": 16
     },
     {
       "company": "Fiserv",
-      "count": 15
-    },
-    {
-      "company": "NCR Voyix",
       "count": 15
     }
   ]
