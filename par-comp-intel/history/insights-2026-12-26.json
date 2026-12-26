@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "weekday": "Saturday",
   "first_seen": "2026-12-26T09:38:55.209682+00:00",
-  "last_updated": "2026-12-26T20:17:29.436725+00:00",
+  "last_updated": "2026-12-26T23:55:53.338141+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -149,7 +149,7 @@
       "first_detected": "2026-12-26T16:10:01.964263+00:00"
     },
     {
-      "text": "NCR Voyix shows concentrated financial/market activity \u2014 5 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada\"",
+      "text": "NCR Voyix shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada\"",
       "sources": [
         {
           "title": "NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada",
@@ -290,6 +290,17 @@
       ],
       "company": "Deliverect",
       "first_detected": "2026-12-26T19:00:16.062585+00:00"
+    },
+    {
+      "text": "Cross-competitor event: DoorDash, Toast appeared together in coverage \u2014 \"Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News\"",
+      "sources": [
+        {
+          "title": "Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1icU9MVlI1UExSNXV4TC1ObFRkMi1obTU2TTRwcjRXQkFXaXplaGxXMFpsME1lRE1feVNXUmp5azZkSUJRdWp1VmpETE5Od2dpbHFBUzJsaW1rb2x5STVzSGgtRGhUOTRUNkpUaUNpTG1fMlVfNFVLOWV3dw?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "first_detected": "2026-12-26T23:55:53.338141+00:00"
     }
   ],
   "most_mentioned": [
@@ -310,6 +321,10 @@
       "count": 16
     },
     {
+      "company": "NCR Voyix",
+      "count": 15
+    },
+    {
       "company": "Global Payments",
       "count": 15
     },
@@ -319,10 +334,6 @@
     },
     {
       "company": "Fiserv",
-      "count": 15
-    },
-    {
-      "company": "PAR",
       "count": 15
     }
   ]
