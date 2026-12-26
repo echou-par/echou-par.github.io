@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "weekday": "Saturday",
   "first_seen": "2026-12-26T09:38:55.209682+00:00",
-  "last_updated": "2026-12-26T09:38:55.209682+00:00",
+  "last_updated": "2026-12-26T16:10:01.964263+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -49,7 +49,7 @@
       "first_detected": "2026-12-26T09:38:55.209682+00:00"
     },
     {
-      "text": "Uber Eats shows concentrated partnership activity \u2014 5 tracked partnership items this cycle. Latest: \"Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - Yahoo Finance\"",
+      "text": "Uber Eats shows concentrated partnership activity \u2014 4 tracked partnership items this cycle. Latest: \"Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - Yahoo Finance\"",
       "sources": [
         {
           "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst - Yahoo Finance",
@@ -125,19 +125,59 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-26T09:38:55.209682+00:00"
+    },
+    {
+      "text": "TouchBistro shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"How Much Did TouchBistro Raise? Funding & Key Investors - Clay\"",
+      "sources": [
+        {
+          "title": "How Much Did TouchBistro Raise? Funding & Key Investors - Clay",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZbHdXQklhOTJNakEtUy1nYWtXcm5rU2ZKSEZzV1g0Q1hVWjE4bWhvVGtXakRwNkdsV0p6ZmY1dENuN3F6cW1hcDNkUUItNnlFTmRHQ1JiQ2Vqb0k5UVc0dQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "InKind lands more funding, Qu adds payments, and TouchBistro sold - Nation\u2019s Restaurant News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWG5fRDdCTS14VUEtSFNjSkRsTmdGRVY2cklSVjREc0V0STZKQ0VjaUN1Sm55UFVhWU5VTEJkZDdzUlRSdXVLN3Q5OFlzOW0tWVVyOWJfdzBvVG05QWFfbzZjeDVEWWJrSW4tZzg2bjRfNF9OYlRsaFp5Rl9Gb0hiZlo2VWlvNVBpMTlmUklMQ2VOUjNN?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "OMERS takes nine-figure loss as TouchBistro sold to Constellation Software for $100-million - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemg1RWpEaFh1TGlyV2V3NW1TYWIwLUdocG81ekRMdFdSbWxULVJlMzlMWGVTd3FKV1lqU0FPbXJjeDNNYmk4S25IaFBHWEdLM21ZV2lZNS1OcEdtcDNZckloeEdpeWJIbnNRY21nVmE5TjhxQ1FzN0JkSG5GV19DNjgyWm9IaEtKVHR5RldFWTR1UjRtRlZMT0tVT0NjcEtrQ2xhV0tXYkhPT2hNWnNxYXNHTTVGZw?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "TouchBistro",
+      "first_detected": "2026-12-26T16:10:01.964263+00:00"
+    },
+    {
+      "text": "NCR Voyix shows concentrated financial/market activity \u2014 5 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada\"",
+      "sources": [
+        {
+          "title": "NCR Voyix Corporation (VYX) Stock Forecasts - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEtLMlhYWGdIY21hSEV2OWd0S2haaldqWloxbUE4Zzk3bG9nakRNaVZHUlR2WVdtSTdTUHBiR0pucjFJTXJTWXRoSFJPY2xxazVtYnlNTDhpaVluMGFlaWxPUUc0WkM2Wkx6RlZxWVVIZUNoVzhzSUJ5MGx3ZUxXZlBTU2l1Z2lvbndFNVNwQXZGTlE?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "NCR Voyix (VYX) Stock May Still Look Reasonable On Earnings Value - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblBOZUdWNWtpd1U5V1VWeFE1NXZsNjA4M0VSUkZDakVnWFkya0hEZG1kR0JLZ1U5dExsajdhQk5qTVBXUXBodkpxRl9QQmhucTQtTV9neUtiNDNwNHQ2WVYzcHdrR3RHdGtkbnlOS3RIVjZEMkgtTVItUnhzVVFNQ3MwZ0pWa1FzUGlVVGNVNHBKdw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Implied Volatility Surging for NCR Voyix Stock Options - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHk0VFNmbkE1UDJaQ2h4NEtWaEZUOVNaNGdTMDhKUlRSbU5EaVpVdEoyZ3lNb1p1d19sTmZwYmM1aU1iVy1FMzNva1Z5dmN0VTVGUmpRb0EtNm9DdWFLejAtSFFVWlc4N1M4SG5zUEJvdDE0NDc0RmxjMnZCaUNEYUdFUlV5a2I2WC1RQmx5a2xrc3VoTl9RVFp5RGRQYkhaLVphaA?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "NCR Voyix",
+      "first_detected": "2026-12-26T16:10:01.964263+00:00"
     }
   ],
   "most_mentioned": [
     {
-      "company": "DoorDash",
-      "count": 18
-    },
-    {
-      "company": "Deliverect",
+      "company": "TouchBistro",
       "count": 16
     },
     {
-      "company": "TouchBistro",
+      "company": "Olo",
       "count": 16
     },
     {
@@ -145,19 +185,23 @@
       "count": 16
     },
     {
+      "company": "Uber Eats",
+      "count": 15
+    },
+    {
+      "company": "Global Payments",
+      "count": 15
+    },
+    {
+      "company": "Deliverect",
+      "count": 15
+    },
+    {
       "company": "Fiserv",
       "count": 15
     },
     {
-      "company": "PAR",
-      "count": 15
-    },
-    {
       "company": "SpotOn",
-      "count": 15
-    },
-    {
-      "company": "Paytronix",
       "count": 15
     }
   ]
