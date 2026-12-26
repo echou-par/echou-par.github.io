@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "weekday": "Saturday",
   "first_seen": "2026-12-26T09:38:55.209682+00:00",
-  "last_updated": "2026-12-26T18:13:56.085174+00:00",
+  "last_updated": "2026-12-26T19:00:16.062585+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
@@ -193,7 +193,7 @@
       "first_detected": "2026-12-26T18:13:56.085174+00:00"
     },
     {
-      "text": "DoorDash shows concentrated campaign activity \u2014 5 tracked campaign items this cycle. Latest: \"Kettering\u2019s Ajanta India Restaurant is a DoorDash Top 50 favorite with deep family roots - Dayton Daily News\"",
+      "text": "DoorDash shows concentrated campaign activity \u2014 3 tracked campaign items this cycle. Latest: \"Kettering\u2019s Ajanta India Restaurant is a DoorDash Top 50 favorite with deep family roots - Dayton Daily News\"",
       "sources": [
         {
           "title": "Kettering\u2019s Ajanta India Restaurant is a DoorDash Top 50 favorite with deep family roots - Dayton Daily News",
@@ -235,12 +235,67 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-26T18:13:56.085174+00:00"
+    },
+    {
+      "text": "Cross-competitor event: Deliverect, DoorDash appeared together in coverage \u2014 \"DoorDash: Integration Overview - Deliverect\"",
+      "sources": [
+        {
+          "title": "DoorDash: Integration Overview - Deliverect",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON242ZnoxdFNnMll6OERMakRkSFhMUEdBS01Hc0NxVDBXVWJJVHBYZnQ1MmR4WUV1X1N3Z0R4Y1MxMGR3UFRldVZuMFF2VUFwcXgzelFDd1E0cE00eWx0d2JXYU9vX0lJREJ5SlIySkxEOF9IbVlldklSYTBPMk52NVRVNA?oc=5",
+          "source": "Google News (deliverect.com)"
+        }
+      ],
+      "first_detected": "2026-12-26T19:00:16.062585+00:00"
+    },
+    {
+      "text": "SpotOn shows concentrated partnership activity \u2014 4 tracked partnership items this cycle. Latest: \"SpotOn Names Local Merchant Services Founding ISO Partner for Restaurant Technology\"",
+      "sources": [
+        {
+          "title": "SpotOn Names Local Merchant Services Founding ISO Partner for Restaurant Technology",
+          "url": "https://www.spoton.com/blog/local-merchant-services-iso-partner/",
+          "source": "SpotOn blog"
+        },
+        {
+          "title": "Incentivio adds SpotOn POS integration, expands Guest Journey analytics - QSR Web",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVNrSVZVOTZxVkx1M01EekJDUUM2OGFRRjVndk5xYlNSMk0zcndGWGJmTjNQM2ZjclFWeXVsU1RXMEc1MEVqcEVCUEFXem5ZWlY3N3htcjM5Q3lXeXpIeWRzNXFNeEV1T2J4YVJyMlJwWkFBZlhFQzJTbUhzdTEzVEN2b1RHLV9JOVpqcS1Tbm9QckhndkJYcklEd29SMmlF?oc=5",
+          "source": "Google News - POS Industry"
+        },
+        {
+          "title": "Incentivio Unveils SpotOn Point of Sale Integration, Unifying In-Store and Digital Guest Relationships for Multi-Unit Restaurant Brands - RestaurantNews.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOckw4NEk1RW5WMk1LYVlSa3pCbDNGN1pRWGJGN01oSmRMZFNiTWZpTVBVR0k5YzBRWV9VSVBBYjR6cjhOWnR6WVdxbFRBR0VjTG9paE5IMG1KajNYZW9STk85ZHJLWGJybDNZWmpqNlBYOXJySlpNR0hFdmw0b0VoYnFZOXE4XzRMUHlqZFFPblQ2X0tVelV6WmI1Mi0tQQ?oc=5",
+          "source": "Google News - POS Industry"
+        }
+      ],
+      "company": "SpotOn",
+      "first_detected": "2026-12-26T19:00:16.062585+00:00"
+    },
+    {
+      "text": "Deliverect shows concentrated product launch activity \u2014 3 tracked product launch items this cycle. Latest: \"Deliverect Earns Premier Status in the Uber Partner Network: here's what it means for your restaurant\"",
+      "sources": [
+        {
+          "title": "Deliverect Earns Premier Status in the Uber Partner Network: here's what it means for your restaurant",
+          "url": "https://www.deliverect.com/en/blog/deliverect/blog/deliverect-premier-status-uber-partner-network-what-it-means-for-restaurants",
+          "source": "Deliverect blog"
+        },
+        {
+          "title": "DoorDash: Integration Overview - Deliverect",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON242ZnoxdFNnMll6OERMakRkSFhMUEdBS01Hc0NxVDBXVWJJVHBYZnQ1MmR4WUV1X1N3Z0R4Y1MxMGR3UFRldVZuMFF2VUFwcXgzelFDd1E0cE00eWx0d2JXYU9vX0lJREJ5SlIySkxEOF9IbVlldklSYTBPMk52NVRVNA?oc=5",
+          "source": "Google News (deliverect.com)"
+        },
+        {
+          "title": "Become a referral or reseller partner - Deliverect",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoTklCZTlZcGFiajVGRnNwOXR1Z1h2N3hNcXRWU1BBaGtnXzc2TE1wczZZZEQwSFZFX0VfOC1vNFp2SXFSdVZ3eFRpdnFldw?oc=5",
+          "source": "Google News (deliverect.com)"
+        }
+      ],
+      "company": "Deliverect",
+      "first_detected": "2026-12-26T19:00:16.062585+00:00"
     }
   ],
   "most_mentioned": [
     {
       "company": "Deliverect",
-      "count": 50
+      "count": 37
     },
     {
       "company": "Lightspeed",
@@ -251,24 +306,24 @@
       "count": 32
     },
     {
-      "company": "DoorDash",
-      "count": 28
-    },
-    {
       "company": "TouchBistro",
       "count": 26
     },
     {
-      "company": "Sparkfly",
-      "count": 26
-    },
-    {
-      "company": "Fiserv",
-      "count": 25
-    },
-    {
       "company": "Paytronix",
       "count": 25
+    },
+    {
+      "company": "Tillster",
+      "count": 25
+    },
+    {
+      "company": "Olo",
+      "count": 24
+    },
+    {
+      "company": "Global Payments",
+      "count": 24
     }
   ]
 }
