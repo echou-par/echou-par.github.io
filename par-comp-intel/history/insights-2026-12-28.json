@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "weekday": "Monday",
   "first_seen": "2026-12-28T10:13:16.176705+00:00",
-  "last_updated": "2026-12-28T23:54:42.669661+00:00",
+  "last_updated": "2026-12-29T03:56:18.157397+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: DoorDash, Toast appeared together in coverage \u2014 \"Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News\"",
@@ -27,7 +27,7 @@
       "first_detected": "2026-12-28T10:13:16.176705+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 9 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 6 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire",
@@ -203,20 +203,73 @@
       ],
       "company": "Global Payments",
       "first_detected": "2026-12-28T23:54:42.669661+00:00"
+    },
+    {
+      "text": "Cross-competitor event: Block, Toast appeared together in coverage \u2014 \"Analysts Offer Insights on Technology Companies: Block (XYZ), Everforth (EFOR) and Toast Inc (TOST) - The Globe and Mail\"",
+      "sources": [
+        {
+          "title": "Analysts Offer Insights on Technology Companies: Block (XYZ), Everforth (EFOR) and Toast Inc (TOST) - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb2JNeTc1anNqME1HRzNORG9GbngxZFhwNGF5R0pqYWNQVlpMT1FZU0Y1RzdTZnY0UVBIVHp0MFp6cS14LUtyOF9MbEd2VWduSmJfdHFLU2R4UVBOcEJVOUFZaWk0ODBqS1RDeEFweUdERG9wdjN5WHN6aVAxNGJVWVI3VG5tZGtkeXBRMkZtZ3dsVVhqS0t1OVhlTU9KbEFWMTlHVEpRVlhwRjlrV1NDLTRKclRaeDN0OC0wNm5Ybkd3d2dKZXdrOXNoeW5WN3NrQlBNa0lnSDQzb0djRXZPLUhiSm5xUnN3a3NqcGFuYk1DMWlVWklLaVZIeVdjcjhUOE9QTm1R?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "first_detected": "2026-12-29T03:56:18.157397+00:00"
+    },
+    {
+      "text": "NCR Voyix shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"NCR Voyix Corporation (VYX) Stock forecasts - Yahoo Finance UK\"",
+      "sources": [
+        {
+          "title": "NCR Voyix Corporation (VYX) Stock forecasts - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1VIRExGZy1tTWczdDVVSnp2TTJnUWs0TTdYR3NWN2hfa24wQzRHTDNUMEJPS3RRR196WkRpc1lvdGY5UWJiRU1RVnU5R2FpTWRBY2lJai01MHRzQk5iWHo3S0xQbXEwSWs3VlJWNm53OFZzUDNfYm9pQXJUbkdMZDlQYXhwbWFIZXNZWG1zR3ZaSHI0?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "NCR Voyix (VYX) Stock May Still Look Reasonable On Earnings Value - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblBOZUdWNWtpd1U5V1VWeFE1NXZsNjA4M0VSUkZDakVnWFkya0hEZG1kR0JLZ1U5dExsajdhQk5qTVBXUXBodkpxRl9QQmhucTQtTV9neUtiNDNwNHQ2WVYzcHdrR3RHdGtkbnlOS3RIVjZEMkgtTVItUnhzVVFNQ3MwZ0pWa1FzUGlVVGNVNHBKdw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Implied Volatility Surging for NCR Voyix Stock Options - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeEY5RTJHcFNPSl9neHFvaXdYRm5IY3MtY01fZjZtVjVJckRoa2NSNkZPeFRLY3VFem1vYlUyZHUyaFRDdWw3SDVsNlNsMGpHTUNycHkwcjNnZFU4MUhoN1RZM3RVYndGMVNOaUpiNEtXZGZfX3ZtZDZ0UEpXOXFEWFZLQzBVM3dhSXA0SFJXZDhpRlhkRDQ4TVNxQnhQb183VEpiblZNeXN3a2I5VFJn?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "NCR Voyix",
+      "first_detected": "2026-12-29T03:56:18.157397+00:00"
     }
   ],
   "most_mentioned": [
     {
-      "company": "Deliverect",
-      "count": 26
+      "company": "DoorDash",
+      "count": 18
+    },
+    {
+      "company": "Uber Eats",
+      "count": 16
+    },
+    {
+      "company": "PAR",
+      "count": 16
+    },
+    {
+      "company": "Global Payments",
+      "count": 16
     },
     {
       "company": "SpotOn",
-      "count": 15
+      "count": 16
     },
     {
-      "company": "Lightspeed",
-      "count": 10
+      "company": "TouchBistro",
+      "count": 16
+    },
+    {
+      "company": "Olo",
+      "count": 16
+    },
+    {
+      "company": "Fiserv",
+      "count": 15
     }
   ]
 }
