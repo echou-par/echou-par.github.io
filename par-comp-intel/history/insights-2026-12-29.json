@@ -2,7 +2,7 @@
   "date": "2026-12-29",
   "weekday": "Tuesday",
   "first_seen": "2026-12-29T12:16:52.452322+00:00",
-  "last_updated": "2026-12-29T12:16:52.452322+00:00",
+  "last_updated": "2026-12-29T20:20:53.171916+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Toast appeared together in coverage \u2014 \"Analysts Offer Insights on Technology Companies: Block (XYZ), Everforth (EFOR) and Toast Inc (TOST) - The Globe and Mail\"",
@@ -71,8 +71,13 @@
       "first_detected": "2026-12-29T12:16:52.452322+00:00"
     },
     {
-      "text": "PAR shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"Par Technology Stock Price Forecast. Should You Buy PAR? - StockInvest.us\"",
+      "text": "PAR shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"PAR 13D / 13G Filings - PAR Technology Corp. SEC 13D / 13G - StockTitan\"",
       "sources": [
+        {
+          "title": "PAR 13D / 13G Filings - PAR Technology Corp. SEC 13D / 13G - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Y0xZd1NadzRRTWlOWEJlYUI0OExEcmUwYkZpVWZsN1ZaeExnUTNoa1ZiVm9lNHVOQWd2bWN6blVnUWF5TGhBdks3eVlpQWl1bHNWTTI5a0VjQ0hCR2NNdEZXUExIQQ?oc=5",
+          "source": "Google News"
+        },
         {
           "title": "Par Technology Stock Price Forecast. Should You Buy PAR? - StockInvest.us",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTdHU0cDFlZUtRUjQ5ekYwYkpWTFc1cGxzWGlpend3c09DMmt2bzlrWXZ0VGVnMjF5YWdRcFF2c3dZRk9PSFQ4?oc=5",
@@ -81,11 +86,6 @@
         {
           "title": "PAR: Par Technology Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sa01TWDhIelNDZzZYRDE3WnU3QUFTbzUyeUhhaHNFSkc5MFdUV2lJeG9aS2t6QWcxSnhXdFdmS19tUHhtcmlYMg?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "Par Technology officer sells $43,182 in common stock - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXpmQ29YX0hjOVA1SmxMNVBxZ1RBYlJVRDZ4VzIyeERJZFNzTjBfSHI4TlE3d21acjh6WjdacUJ3Q2Q5V3pqbktzckx5NmY0YWpVRWtyb3p5U185WEpNZVhJNm16THlxN3Y1eW5OdERTOUpVWGZhTVpaei12ZzVGYi1FWTRxV1RkNFdWRVRhdmJWUWNrM2JMMDRpNmVzSVQzUUZDSVdXUktHSnRiM1FzU0h3VzFzdw?oc=5",
           "source": "Google News"
         }
       ],
@@ -106,8 +106,8 @@
           "source": "Google News"
         },
         {
-          "title": "Global Payments (NYSE:GPN) Goes Ex-Dividend December 10: USD 0.25 Per Share While Worldpay Synergies Target Rises to USD 650 Million - Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxON3Y1bWg3RHpBZmxSWWVENm15NE9MZ0dDa0Q1eDlXdVI3dW5QNXRjWEFLNUdma1RoTkVNcHZycXY3RGdhMGRGMnZPc2l5X25FYXFtdkVHeVU1YXhtZld1eV9VM3B1R3kxR3E2bDFiVlp1b2h5SDVIekd0eklJVzlhYnoyZjluNkVKbEhMZl80SHJjcENtWkotMzdSWWZ5RGFJbTJlODV2Sk1hbmY1SnpVYWlORU5YcVpBTVNlZ0FYLTBXbFl4ek9WRzFjRDZkbnhGT21kem5NdjAzQjZtc2ljOVhRdXpaaUo5dmxCb081clR1QlFDRjh2VHhyODVhb3RL?oc=5",
+          "title": "Why Is Global Payments Stock Rising Monday? - Global Payments (NYSE:GPN) - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDBlSjFkR3VySnJiemNSWjNBX0JqYU5ldXJLNUtnVFhLbktHMFplOF92VXJ2aTg0Zk1zLWhkVzU5amhNVlVZR0tUNjN0d21jMUFyNkhwZDJnajRhSlc3aGpnOFdPUTVHM1hMYnotYldMY0VER1hoZEo2WU5BX2FscGZpQzJWcnhfNjduUkU4Zw?oc=5",
           "source": "Google News"
         }
       ],
@@ -125,6 +125,17 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-29T12:16:52.452322+00:00"
+    },
+    {
+      "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
+      "sources": [
+        {
+          "title": "Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGxFU3g4LVUzQzVFbEtlYVEyeUV2X2d6MExKN2c3c05uSERPVXl3ajlTWHN3T0lxRmFwNUxibnRBQUNEaHBJSGhuWVdnRlZ5aDYtbnFCZ1QtbTdka281YVhjczVMaE55aUFPdlJiQUMwVFE1NGlvYXJleGpWYy1jeGg4TjJzMV9keUd3cGtqTHpqVm9rTlE?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "first_detected": "2026-12-29T20:20:53.171916+00:00"
     }
   ],
   "most_mentioned": [
@@ -133,15 +144,15 @@
       "count": 18
     },
     {
-      "company": "Uber Eats",
-      "count": 16
-    },
-    {
       "company": "PAR",
       "count": 16
     },
     {
-      "company": "SpotOn",
+      "company": "Global Payments",
+      "count": 16
+    },
+    {
+      "company": "NCR Voyix",
       "count": 16
     },
     {
@@ -153,11 +164,11 @@
       "count": 16
     },
     {
-      "company": "Fiserv",
+      "company": "Uber Eats",
       "count": 15
     },
     {
-      "company": "Lightspeed",
+      "company": "Fiserv",
       "count": 15
     }
   ]
