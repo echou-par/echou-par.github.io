@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "weekday": "Monday",
   "first_seen": "2026-12-28T10:13:16.176705+00:00",
-  "last_updated": "2026-12-28T23:26:36.715788+00:00",
+  "last_updated": "2026-12-28T23:54:42.669661+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: DoorDash, Toast appeared together in coverage \u2014 \"Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News\"",
@@ -191,40 +191,32 @@
       ],
       "company": "Toast",
       "first_detected": "2026-12-28T23:26:36.715788+00:00"
+    },
+    {
+      "text": "Global Payments (GPN) leading revenue growth at +63.7% YoY \u2014 fastest grower among tracked public competitors.",
+      "sources": [
+        {
+          "title": "Global Payments financials on Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GPN/financials",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "company": "Global Payments",
+      "first_detected": "2026-12-28T23:54:42.669661+00:00"
     }
   ],
   "most_mentioned": [
     {
       "company": "Deliverect",
-      "count": 50
-    },
-    {
-      "company": "Lightspeed",
-      "count": 34
+      "count": 26
     },
     {
       "company": "SpotOn",
-      "count": 33
+      "count": 15
     },
     {
-      "company": "DoorDash",
-      "count": 28
-    },
-    {
-      "company": "TouchBistro",
-      "count": 26
-    },
-    {
-      "company": "Sparkfly",
-      "count": 26
-    },
-    {
-      "company": "Uber Eats",
-      "count": 25
-    },
-    {
-      "company": "Global Payments",
-      "count": 25
+      "company": "Lightspeed",
+      "count": 10
     }
   ]
 }
