@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:52:36.424792+00:00",
+  "updated": "2026-12-29T21:26:15.321827+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Toast appeared together in coverage \u2014 \"Analysts Offer Insights on Technology Companies: Block (XYZ), Everforth (EFOR) and Toast Inc (TOST) - The Globe and Mail\"",
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 9 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire",
@@ -85,6 +85,27 @@
       "company": "DoorDash"
     },
     {
+      "text": "PAR shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"PAR 13D / 13G Filings - PAR Technology Corp. SEC 13D / 13G - StockTitan\"",
+      "sources": [
+        {
+          "title": "PAR 13D / 13G Filings - PAR Technology Corp. SEC 13D / 13G - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Y0xZd1NadzRRTWlOWEJlYUI0OExEcmUwYkZpVWZsN1ZaeExnUTNoa1ZiVm9lNHVOQWd2bWN6blVnUWF5TGhBdks3eVlpQWl1bHNWTTI5a0VjQ0hCR2NNdEZXUExIQQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Par Technology Stock Price Forecast. Should You Buy PAR? - StockInvest.us",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTdHU0cDFlZUtRUjQ5ekYwYkpWTFc1cGxzWGlpend3c09DMmt2bzlrWXZ0VGVnMjF5YWdRcFF2c3dZRk9PSFQ4?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "PAR: Par Technology Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sa01TWDhIelNDZzZYRDE3WnU3QUFTbzUyeUhhaHNFSkc5MFdUV2lJeG9aS2t6QWcxSnhXdFdmS19tUHhtcmlYMg?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "PAR"
+    },
+    {
       "text": "Global Payments shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Global Payments (NYSE:GPN) Stock Forecast & Analyst Predictions - Simply Wall St\"",
       "sources": [
         {
@@ -104,27 +125,6 @@
         }
       ],
       "company": "Global Payments"
-    },
-    {
-      "text": "Lightspeed shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Backorder vs. Out of Stock: What\u2019s the Difference?\"",
-      "sources": [
-        {
-          "title": "Backorder vs. Out of Stock: What\u2019s the Difference?",
-          "url": "https://www.lightspeedhq.com/blog/backorder-vs-out-of-stock-whats-the-difference/",
-          "source": "Lightspeed blog"
-        },
-        {
-          "title": "What is a Stockout? 18 Ways to Prevent Stockouts for Businesses",
-          "url": "https://www.lightspeedhq.com/blog/what-are-stockouts/",
-          "source": "Lightspeed blog"
-        },
-        {
-          "title": "Lightspeed Commerce Inc. (LSPD.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GVnUxd2tpQkJuNzNGM1ZHV2FEY3BISWxTclEtNjFGQWNOQXV0MF9VekxlY0JqcWcxTzdBbFpvODhPdzYyX3BHdVd1NEFwM2Vsd2s4WUlB?oc=5",
-          "source": "Google News"
-        }
-      ],
-      "company": "Lightspeed"
     }
   ],
   "most_mentioned": [
@@ -138,15 +138,11 @@
     },
     {
       "company": "SpotOn",
-      "count": 33
+      "count": 34
     },
     {
       "company": "DoorDash",
-      "count": 28
-    },
-    {
-      "company": "NCR Voyix",
-      "count": 26
+      "count": 27
     },
     {
       "company": "TouchBistro",
@@ -157,7 +153,11 @@
       "count": 25
     },
     {
-      "company": "Global Payments",
+      "company": "NCR Voyix",
+      "count": 25
+    },
+    {
+      "company": "Paytronix",
       "count": 25
     }
   ]

@@ -2,7 +2,7 @@
   "date": "2026-12-29",
   "weekday": "Tuesday",
   "first_seen": "2026-12-29T12:16:52.452322+00:00",
-  "last_updated": "2026-12-29T20:52:36.424792+00:00",
+  "last_updated": "2026-12-29T21:26:15.321827+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Toast appeared together in coverage \u2014 \"Analysts Offer Insights on Technology Companies: Block (XYZ), Everforth (EFOR) and Toast Inc (TOST) - The Globe and Mail\"",
@@ -27,7 +27,7 @@
       "first_detected": "2026-12-29T12:16:52.452322+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 9 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 10 tracked partnership items this cycle. Latest: \"Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire\"",
       "sources": [
         {
           "title": "Deliverect and Flytrex Partner to Bring Ultrafast Drone Delivery to Restaurants and Retailers - PR Newswire",
@@ -215,15 +215,11 @@
     },
     {
       "company": "SpotOn",
-      "count": 33
+      "count": 34
     },
     {
       "company": "DoorDash",
-      "count": 28
-    },
-    {
-      "company": "NCR Voyix",
-      "count": 26
+      "count": 27
     },
     {
       "company": "TouchBistro",
@@ -234,7 +230,11 @@
       "count": 25
     },
     {
-      "company": "Global Payments",
+      "company": "NCR Voyix",
+      "count": 25
+    },
+    {
+      "company": "Paytronix",
       "count": 25
     }
   ]
