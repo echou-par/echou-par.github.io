@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "weekday": "Thursday",
   "first_seen": "2026-12-31T12:03:59.074996+00:00",
-  "last_updated": "2026-12-31T20:06:29.023073+00:00",
+  "last_updated": "2026-12-31T20:36:57.620808+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Square appeared together in coverage \u2014 \"Block could beat Square\u2019s new volume growth targets, UBS analysis suggests - Proactive financial news\"",
@@ -27,8 +27,13 @@
       "first_detected": "2026-12-31T12:03:59.074996+00:00"
     },
     {
-      "text": "Deliverect shows concentrated partnership activity \u2014 5 tracked partnership items this cycle. Latest: \"McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web\"",
+      "text": "Deliverect shows concentrated partnership activity \u2014 9 tracked partnership items this cycle. Latest: \"Dispatch: Activate a Dispatch Partner for a Location - Deliverect\"",
       "sources": [
+        {
+          "title": "Dispatch: Activate a Dispatch Partner for a Location - Deliverect",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOczF5MnplMEZ6aTdHamwzNU9TclFLdDlRUjQ3M2xIbGhSTE45S1dYWURzU3BjTXphUXNVV0FkRkpSSDNmRERabjMtbEdBR2NST05FRHRPY1BZczlUWW0xc3pETU1UcjQwa2daRnV2TDFrUHNxQzJxcnhYQ3JCS2xwNlZHVTVzZHlfdThyZTRMcm1sYmd3Ymc4SUQ4MVdZVFF3?oc=5",
+          "source": "Google News (deliverect.com)"
+        },
         {
           "title": "McDonald\u2019s partners with Deliverect to streamline McDelivery operations - QSR Web",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGpFWUhySW5KQ0h0RFhna0RYRkc4azBhQ2FuREptZGFWVU4wRkJLMTNsQU5RZWEwRU1OSEQxZHdEWnFjNHhyei10UUdVZVlDc0RwNzExeFE4TVFIcDFvaWdnSHBONVVUMlRZWVhQR0dwVXpja2NQQnNtZ3JTU3JqbU94WS1oQTc4MmtwN3FQLW1aTmthNGZSMXZjRWEwOEJU?oc=5",
@@ -37,11 +42,6 @@
         {
           "title": "Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGxFU3g4LVUzQzVFbEtlYVEyeUV2X2d6MExKN2c3c05uSERPVXl3ajlTWHN3T0lxRmFwNUxibnRBQUNEaHBJSGhuWVdnRlZ5aDYtbnFCZ1QtbTdka281YVhjczVMaE55aUFPdlJiQUMwVFE1NGlvYXJleGpWYy1jeGg4TjJzMV9keUd3cGtqTHpqVm9rTlE?oc=5",
-          "source": "Google News"
-        },
-        {
-          "title": "McDonald's makes Uber its preferred app delivery partner across 14 markets, with Deliverect behind Uber Direct - Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTlMzSy02TjlYVnBMcEVsMUQ3aFhFZDB3X05WbVJzQ2JNWGJQTHNZSVU1d21oX3o3UHBTeWpmNkhvMGRCMEN2Tk5xclVrdXFGdGtIX1ZDRG1CaUJidVN4TWw4dlJfLTlPMFBVSU51QUotZnN3Rm9ISjhQN2RybkNfVUgwMlZFMmFUODNhc3UtMU52VW4yeE5xQmdqT2hmX0xFczFKNVJ5TE1sQ0N1dVJmcmVIY0xxY25hM2Q2R0YwVmxkWE9aZjVxY0xobGdCZnluNUlXazctMVlJRXM?oc=5",
           "source": "Google News"
         }
       ],
@@ -160,7 +160,7 @@
       "first_detected": "2026-12-31T20:06:29.023073+00:00"
     },
     {
-      "text": "Shift4 (FOUR) stock declined 7.1% over the past week \u2014 material weekly move relative to broader cohort.",
+      "text": "Shift4 (FOUR) stock declined 6.0% over the past week \u2014 material weekly move relative to broader cohort.",
       "sources": [
         {
           "title": "Thomas St\u00fcmmler - Co-founder and former CEO, Vectron by Shift4 - yespress.io",
@@ -179,36 +179,36 @@
   ],
   "most_mentioned": [
     {
-      "company": "DoorDash",
-      "count": 18
+      "company": "Deliverect",
+      "count": 51
     },
     {
-      "company": "Olo",
-      "count": 17
+      "company": "Lightspeed",
+      "count": 34
     },
     {
-      "company": "Uber Eats",
-      "count": 16
+      "company": "SpotOn",
+      "count": 32
     },
     {
       "company": "NCR Voyix",
-      "count": 16
-    },
-    {
-      "company": "PAR",
-      "count": 16
-    },
-    {
-      "company": "Deliverect",
-      "count": 16
+      "count": 26
     },
     {
       "company": "TouchBistro",
-      "count": 16
+      "count": 26
     },
     {
-      "company": "Fiserv",
-      "count": 15
+      "company": "Olo",
+      "count": 25
+    },
+    {
+      "company": "Uber Eats",
+      "count": 25
+    },
+    {
+      "company": "Paytronix",
+      "count": 25
     }
   ]
 }
