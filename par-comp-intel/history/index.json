@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-31T03:32:10.101788+00:00",
+  "updated": "2026-12-31T12:03:59.074996+00:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "weekday": "Thursday",
+      "insight_count": 7,
+      "last_updated": "2026-12-31T12:03:59.074996+00:00"
+    },
     {
       "date": "2026-12-30",
       "weekday": "Wednesday",
@@ -180,12 +186,6 @@
       "weekday": "Tuesday",
       "insight_count": 7,
       "last_updated": "2026-12-01T12:04:03.143251+00:00"
-    },
-    {
-      "date": "2026-11-30",
-      "weekday": "Monday",
-      "insight_count": 11,
-      "last_updated": "2026-12-01T04:51:22.574359+00:00"
     }
   ]
 }
