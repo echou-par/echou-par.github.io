@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "weekday": "Friday",
   "first_seen": "2027-01-01T09:33:41.581924+00:00",
-  "last_updated": "2027-01-01T09:33:41.581924+00:00",
+  "last_updated": "2027-01-01T18:01:32.204346+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Square appeared together in coverage \u2014 \"Block could beat Square\u2019s new volume growth targets, UBS analysis suggests - Proactive financial news\"",
@@ -71,13 +71,8 @@
       "first_detected": "2027-01-01T09:33:41.581924+00:00"
     },
     {
-      "text": "Shift4 shows concentrated financial/market activity \u2014 8 tracked financial/market items this cycle. Latest: \"Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo Finance\"",
+      "text": "Shift4 shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Shift4 Is Borrowing To Buy Back Its Own Stock (FOUR) - Seeking Alpha\"",
       "sources": [
-        {
-          "title": "Shift4 Payments, Inc. (FOUR) Stock Forecasts - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS05PYzFpSHg2SDAxNERzbEk1N0daSjR6UVlYOVUxeFpNcncwdFNLb2dSM05maXVWRnQyMDBYNGItR0M3NmFUUW12aVVib1hRYTZxOTFuS2FyN2MybC1FazVBMzFsdTZLSkpWX190QkJBajdXSGIyZGdTa3NaZ3J4ckNLcDdUUlVNNDdNSmE1WQ?oc=5",
-          "source": "Google News"
-        },
         {
           "title": "Shift4 Is Borrowing To Buy Back Its Own Stock (FOUR) - Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZkhZVmswTm1XT2hMTmpoQ0ZDSTVWUlJCTnJBNFpqLWFOSkpad29BTjlyeTVnTmFtSEN6TERBeG5seXFpd3ZVczRPUGh1dVFWdmJiTHFKNDVrbC1uVUU3SkowamJmMG1EczNNWjY5Q0twWTlzSEM5TWZYalBCUVNIRjhrUFlDR2M1eVpUN0Ntdw?oc=5",
@@ -86,6 +81,11 @@
         {
           "title": "Shift4 Payments (FOUR) Stock Still Looks Overvalued Following Its 43% Slide - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFJxUjB5aFkxNVJlcFZSZU96WHFHSG5XNmlvcHlid19tR1VtaXJvMnhWbzZyRlJYNFNqaUhwd2poWnpTV003NTItQVRHeVZaVk1qNXVPaTlxWXd2di1PUmktdzRzWWhoMmVwWEZjdVk1S3ZFZWN3Q2lRYmQ0R0h6U0Y5bkY2X3VuRDVNR21XRXJlczZBZnBtYllOWi1XQQ?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Shift4 Payments stock backed by B.Riley on TFS growth, $77 target - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVFzWTkzbExqZ0hWMEEzZUhLMmlNWDRueWlmZHVSdGlNWm1GNzgweHdJcXZCaW5pZ01nZWZBSHlmaExZYU0wbUhUcDNXSmJTYmVKMmY3cnZYVDJTTmpPdnV1MVpUREpkWjFIdGtLeFRnSk1zTzRsb0x2LTBYYmNFLXA1Q0RVbzVnMWhnajk2UFdrVFlSWk1xbGF3RVF6U1lnX2IxbU12Q21JOXhpQ3M0QVhFVDhEOWtGaG9VVjgyQQ?oc=5",
           "source": "Google News"
         }
       ],
@@ -125,28 +125,53 @@
       ],
       "company": "Uber",
       "first_detected": "2027-01-01T09:33:41.581924+00:00"
+    },
+    {
+      "text": "Cross-competitor event: DoorDash, Toast appeared together in coverage \u2014 \"Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News\"",
+      "sources": [
+        {
+          "title": "Restaurant jobs, DoorDash, and Toast - Nation\u2019s Restaurant News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1icU9MVlI1UExSNXV4TC1ObFRkMi1obTU2TTRwcjRXQkFXaXplaGxXMFpsME1lRE1feVNXUmp5azZkSUJRdWp1VmpETE5Od2dpbHFBUzJsaW1rb2x5STVzSGgtRGhUOTRUNkpUaUNpTG1fMlVfNFVLOWV3dw?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "first_detected": "2027-01-01T18:01:32.204346+00:00"
+    },
+    {
+      "text": "Global Payments shows concentrated financial/market activity \u2014 6 tracked financial/market items this cycle. Latest: \"Can Strong Revenue Growth and Earnings Execution Support Global Payments\u2019 (GPN) Further Upside? - Yahoo Finance\"",
+      "sources": [
+        {
+          "title": "Can Strong Revenue Growth and Earnings Execution Support Global Payments\u2019 (GPN) Further Upside? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMGZaTlBVcXVBTTd4cUs5cmt3ekVlWm5NaEdsbVcxaHJfUTA0aHJnMVR0Y2hoVDE3T19Vc1VySlJrcUxYdnB5RFNaUWRWanR3UDZrYlBUWHZDYmhQdEJyRU9NYm42Wlc3dTlwUTRGR3A4Z2Q3eVdta00wRWViYzhuSG1jTThTU3pBN01Ub0JQRE1KSExQM21ST2IzRnZFM0lOZGM2N3hHT0I?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Why Is Global Payments Stock Rising Monday? - Global Payments (NYSE:GPN) - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDBlSjFkR3VySnJiemNSWjNBX0JqYU5ldXJLNUtnVFhLbktHMFplOF92VXJ2aTg0Zk1zLWhkVzU5amhNVlVZR0tUNjN0d21jMUFyNkhwZDJnajRhSlc3aGpnOFdPUTVHM1hMYnotYldMY0VER1hoZEo2WU5BX2FscGZpQzJWcnhfNjduUkU4Zw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "What Is Next For Global Payments (GPN) After Elliott Pressure And Authentication Upgrade? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzFhV2pJb0s2bUlQcllxcVU0UDBaMWdQTWVtbVFsWkRmWHFXaVJ0RXJRVkRjMHUxYXVkT09yeExfeENuLWdMZkprbmc4cnJGNDNmWFRKQVVaUDczUnN3a1ZuNWRaYTZmMWk3UnNCSHVKSHY1UmxNbm1tWVptRTdvOXJqUE5OUklHN01tYklKRF9jREhfYzRndW02eWlSQQ?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Global Payments",
+      "first_detected": "2027-01-01T18:01:32.204346+00:00"
     }
   ],
   "most_mentioned": [
     {
       "company": "DoorDash",
-      "count": 19
+      "count": 16
     },
     {
       "company": "Uber Eats",
       "count": 16
     },
     {
-      "company": "Deliverect",
-      "count": 16
-    },
-    {
-      "company": "TouchBistro",
-      "count": 16
-    },
-    {
-      "company": "Olo",
-      "count": 16
+      "company": "Fiserv",
+      "count": 15
     },
     {
       "company": "NCR Voyix",
@@ -157,7 +182,15 @@
       "count": 15
     },
     {
-      "company": "Fiserv",
+      "company": "Deliverect",
+      "count": 15
+    },
+    {
+      "company": "ItsaCheckmate",
+      "count": 15
+    },
+    {
+      "company": "Paytronix",
       "count": 15
     }
   ]
