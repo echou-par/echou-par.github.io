@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:59:30.242550+00:00",
+  "updated": "2027-01-02T05:53:41.441841+00:00",
   "ranges": {
     "1W": [
       {
@@ -187,6 +187,67 @@
         "price": 58.37
       }
     ],
-    "YTD": []
+    "YTD": [
+      {
+        "ticker": "PAR",
+        "company": "PAR",
+        "change_pct": -44.28,
+        "price": 19.37
+      },
+      {
+        "ticker": "TOST",
+        "company": "Toast",
+        "change_pct": -8.81,
+        "price": 33.43
+      },
+      {
+        "ticker": "DASH",
+        "company": "DoorDash",
+        "change_pct": -24.83,
+        "price": 173.28
+      },
+      {
+        "ticker": "VYX",
+        "company": "NCR Voyix",
+        "change_pct": -21.11,
+        "price": 8.11
+      },
+      {
+        "ticker": "LSPD",
+        "company": "Lightspeed",
+        "change_pct": -23.37,
+        "price": 9.28
+      },
+      {
+        "ticker": "FOUR",
+        "company": "Shift4",
+        "change_pct": -37.9,
+        "price": 40.73
+      },
+      {
+        "ticker": "XYZ",
+        "company": "Block (Square)",
+        "change_pct": 0.29,
+        "price": 71.68
+      },
+      {
+        "ticker": "GPN",
+        "company": "Global Payments",
+        "change_pct": 13.03,
+        "price": 86.5
+      },
+      {
+        "ticker": "FISV",
+        "company": "Fiserv",
+        "change_pct": -30.16,
+        "price": 47.99
+      },
+      {
+        "ticker": "UBER",
+        "company": "Uber",
+        "change_pct": -32.28,
+        "price": 58.37
+      }
+    ]
   }
 }
