@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "weekday": "Saturday",
   "first_seen": "2027-01-02T05:53:41.441841+00:00",
-  "last_updated": "2027-01-02T05:53:41.441841+00:00",
+  "last_updated": "2027-01-02T13:24:04.575973+00:00",
   "insights": [
     {
       "text": "Cross-competitor event: Block, Square appeared together in coverage \u2014 \"Block could beat Square\u2019s new volume growth targets, UBS analysis suggests - Proactive financial news\"",
@@ -130,6 +130,39 @@
       ],
       "company": "NCR Voyix",
       "first_detected": "2027-01-02T05:53:41.441841+00:00"
+    },
+    {
+      "text": "Cross-competitor event: Deliverect, Uber Eats appeared together in coverage \u2014 \"Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual\"",
+      "sources": [
+        {
+          "title": "Deliverect named Premier partner for Uber Eats, Uber Direct - Fast Casual",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGxFU3g4LVUzQzVFbEtlYVEyeUV2X2d6MExKN2c3c05uSERPVXl3ajlTWHN3T0lxRmFwNUxibnRBQUNEaHBJSGhuWVdnRlZ5aDYtbnFCZ1QtbTdka281YVhjczVMaE55aUFPdlJiQUMwVFE1NGlvYXJleGpWYy1jeGg4TjJzMV9keUd3cGtqTHpqVm9rTlE?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "first_detected": "2027-01-02T13:24:04.575973+00:00"
+    },
+    {
+      "text": "Toast shows concentrated financial/market activity \u2014 7 tracked financial/market items this cycle. Latest: \"Toast, Inc. (TOST) stock price, news, quote and history - Yahoo Finance UK\"",
+      "sources": [
+        {
+          "title": "Toast, Inc. (TOST) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PeVFnTWt1emNWVHJPM3RvUGlIRFhOUmRBaUQyRUJ5QTdJVWVxbUJPYVBLQUN0Z0tId2Q1ZkM3Z3VDQ1dXR3l0RnZPeXV0N3JvdHc?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Toast, Inc. (TOST) Stock Forecasts - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZDFvOEJxeWUxTW5zckZpbkRTZzJDSThYMkF4bW1CbE9LeFNxNkkzcXpKYmd6ZmtyYzRvT3liSUxLeW5ENEtXcEtDS1R0YXVUTUR2NjBSSDFkdUNQb1p3bVBzSU4zbEJUOHlhV09TNmlHVzZ6d2JhYnZicktINFhmWkVsTUFXTHNQck1TWmkyNUpGb2tq?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Toast Inc. R (71Y.DE) Q2 FY2026 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzhZZjRjZzBrcWpNbmNfYXFCU0s1SVJMRUZ2aDZLNFgzX1lBZE56cHZXTWsyeFVKR1NMVWNZTUZDeDYzVXpoYmwyVHZMcHpaMDhDSXVKbl9yWDk1RFp5eTlaR3ZxNnktYWpmcTl1WkE4VTU5SjlseGQ4M1JWRnJWNXE0RUxlU2xQd2dlN1ZZMzdqdw?oc=5",
+          "source": "Google News"
+        }
+      ],
+      "company": "Toast",
+      "first_detected": "2027-01-02T13:24:04.575973+00:00"
     }
   ],
   "most_mentioned": [
@@ -138,11 +171,15 @@
       "count": 19
     },
     {
-      "company": "PAR",
+      "company": "Olo",
       "count": 17
     },
     {
       "company": "Uber Eats",
+      "count": 16
+    },
+    {
+      "company": "PAR",
       "count": 16
     },
     {
@@ -151,10 +188,6 @@
     },
     {
       "company": "TouchBistro",
-      "count": 16
-    },
-    {
-      "company": "Olo",
       "count": 16
     },
     {
